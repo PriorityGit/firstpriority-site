@@ -1,16 +1,14 @@
-// Animated missed-call section. Data: 411 Locals study (Jan 2016) — 85 businesses,
-// 58 industries, 30 days: 37.8% answered live, 37.8% voicemail, 24.3% no answer.
+// Animated missed-call section. Data: Quo, Small Business Callback Statistics (2026):
+// 16.7M missed calls over three months; 31% got a callback within 48 hours, 69% never did.
 (function () {
   var root = document.getElementById('why-it-matters');
   if (!root) return;
 
   var DATA = [
-    { k: 'answered',  label: 'Answered by a person', pct: 37.8, cells: 38,
-      tip: 'Only about 1 in 3 calls reached a live person.' },
-    { k: 'voicemail', label: 'Sent to voicemail',    pct: 37.8, cells: 38,
-      tip: 'Many callers hang up instead of leaving a message, and call the next business.' },
-    { k: 'missed',    label: 'No answer at all',     pct: 24.3, cells: 24,
-      tip: 'Nobody picked up and there was no voicemail. The lead is simply gone.' }
+    { k: 'answered', label: 'Called back within 48 hours', pct: 31, cells: 31,
+      tip: 'Only about 3 in 10 missed callers heard back, nearly all within a day.' },
+    { k: 'missed',   label: 'Never called back',           pct: 69, cells: 69,
+      tip: 'No call back within 48 hours. The customer has likely moved on to a competitor.' }
   ];
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -73,16 +71,16 @@
       waffle.appendChild(c); cells.push(c);
     }
   });
-  var TYPICAL = 'Out of every 100 calls, about <strong>62 never reach a person</strong>. Each one is a customer who may call your competitor next.';
-  var SARAH = 'With Sarah, <strong>all 100 get answered</strong>: she books appointments, takes messages and sends you the lead, 24/7.';
+  var TYPICAL = 'Out of every 100 missed calls, <strong>69 never get a call back</strong>. Each one is a customer who may call your competitor next.';
+  var SARAH = 'With Sarah, <strong>those 69 callers are answered on the spot</strong>: she books appointments, takes messages and sends you the lead, 24/7.';
 
   // Unanswered calls blink like a ringing phone, each on its own beat.
   cells.forEach(function (c) { c.style.animationDelay = (Math.random() * 1.6).toFixed(2) + 's'; });
 
   // Waffle legend counts tick between modes.
   var wLegend = waffle.parentNode.querySelectorAll('.mc-legend b');
-  var COUNTS = { typical: [38, 38, 24, 0], sarah: [38, 0, 0, 62] };
-  var shown = [0, 0, 0, 0], countTok = 0;
+  var COUNTS = { typical: [31, 69, 0], sarah: [31, 0, 69] };
+  var shown = [0, 0, 0], countTok = 0;
   function setCounts(mode) {
     var to = COUNTS[mode], from = shown.slice(), t0 = null, dur = reduce ? 0 : 900, tok = ++countTok;
     function step(t) {
