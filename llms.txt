@@ -1,17 +1,17 @@
 # FirstPriority.AI
 
-> FirstPriority.AI does technical consulting and custom software development for small and mid-size businesses in Salinas, across Monterey County, California, and nationwide. We help businesses decide what to build, then design, build and integrate it: web apps, client portals, dashboards, API integrations and AI agents. We also build websites, do local SEO, and run Sarah, a 24/7 bilingual AI receptionist.
+> FirstPriority.AI does technical consulting, custom software development tailored to any business, and SEO for small and mid-size businesses in Salinas, across Monterey County, California, and nationwide. We help businesses decide what to build, then design, build and integrate it: web apps, client portals, dashboards, API integrations and AI agents. We also offer AI strategy and training, build websites, and run Sarah, a 24/7 bilingual AI receptionist.
 
 ## Core services
 
 - Technical consulting: stack and architecture reviews, build-vs-buy and vendor selection, integration and automation roadmaps, AI readiness and use-case assessment, ROI modeling.
-- Custom software development: web apps, client portals and dashboards, mobile-friendly apps for field teams, API integrations between business tools, AI agents and automation.
+- Custom software development, tailored to any business: web apps, client portals and dashboards, mobile-friendly apps for field teams, API integrations between business tools, AI agents and automation.
+- SEO and search visibility: technical and local SEO audits, Google Business Profile optimization, content strategy, and visibility in ChatGPT, Gemini and Perplexity answers.
 
 ## Also offered
 
 - AI strategy and roadmap, and AI training and workshops.
 - Websites: fast, mobile-first sites with booking, contact forms and AI chat.
-- Local SEO and Google Business Profile optimization, and AI search visibility.
 - AI answering service and call dispatch: Sarah answers calls 24/7 in English and Spanish.
 
 ## Results
