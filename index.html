@@ -122,7 +122,8 @@
         .logo span { color: var(--accent); }
 
         .logo-img { height: 36px; width: auto; display: block; }
-        @media (max-width: 600px) { .logo-img { height: 28px; } }
+        .logo-tld { margin-left: -10px; color: #00d4ff; font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif; font-size: 30px; line-height: 36px; font-weight: 400; letter-spacing: 0.01em; }
+        @media (max-width: 600px) { .logo-img { height: 28px; } .logo-tld { font-size: 23px; line-height: 28px; margin-left: -10px; } }
 
         nav {
             display: flex;
@@ -1184,7 +1185,8 @@
     <header>
         <div class="header-container">
             <div class="logo-wrap">
-                <img class="logo-img" src="logo.png" alt="FirstPriority.ai" width="205" height="36">
+                <img class="logo-img" src="logo.png" alt="" width="205" height="36"><span class="logo-tld" aria-hidden="true">.ai</span>
+                <span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">FirstPriority.ai</span>
             </div>
             <nav>
                 <a href="#home">Home</a>
