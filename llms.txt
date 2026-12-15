@@ -1,15 +1,18 @@
 # FirstPriority.AI
 
-> FirstPriority.AI serves small businesses in Salinas, across Monterey County, California, and nationwide. Its AI receptionist, Sarah, answers every call 24/7 in English and Spanish, answers questions, books appointments and dispatches jobs, so no lead goes to voicemail. FirstPriority also does local SEO, Google Business Profile optimization, AI search visibility and websites.
+> FirstPriority.AI does technical consulting and custom software development for small and mid-size businesses in Salinas, across Monterey County, California, and nationwide. We help businesses decide what to build, then design, build and integrate it: web apps, client portals, dashboards, API integrations and AI agents. We also build websites, do local SEO, and run Sarah, a 24/7 bilingual AI receptionist.
 
-## Services
+## Core services
 
-- AI answering service and receptionist: Sarah answers the business phone line 24/7, in English and Spanish.
-- Call routing and dispatch: AI voice agents qualify callers and route or dispatch them to the right person or job in real time.
-- Local SEO and Google Business Profile: profile optimization, local SEO and technical SEO audits.
-- AI search optimization: visibility in ChatGPT, Gemini and Perplexity answers.
+- Technical consulting: stack and architecture reviews, build-vs-buy and vendor selection, integration and automation roadmaps, AI readiness and use-case assessment, ROI modeling.
+- Custom software development: web apps, client portals and dashboards, mobile-friendly apps for field teams, API integrations between business tools, AI agents and automation.
+
+## Also offered
+
+- AI strategy and roadmap, and AI training and workshops.
 - Websites: fast, mobile-first sites with booking, contact forms and AI chat.
-- AI consulting and process automation for small businesses.
+- Local SEO and Google Business Profile optimization, and AI search visibility.
+- AI answering service and call dispatch: Sarah answers calls 24/7 in English and Spanish.
 
 ## Results
 
@@ -17,7 +20,7 @@
 
 ## Contact
 
-- Phone: +1-831-661-9911 (call to talk to Sarah)
+- Phone: +1-831-661-9911
 - Email: fprioai@gmail.com
 - Book a free 15-minute strategy call: https://firstpriority.ai/booking.html
 
