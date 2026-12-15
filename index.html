@@ -1027,6 +1027,12 @@
               "name": "Technical Consulting",
               "description": "Senior technical guidance on your stack, architecture and integrations: what to build, what to buy, and how to wire it together.",
               "areaServed": "Monterey County, CA"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": 997,
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
             }
           },
           {
@@ -1036,6 +1042,12 @@
               "name": "Custom Software Development",
               "description": "Custom software tailored to any business: web apps, client portals, dashboards, mobile-friendly field apps, API integrations and AI agents.",
               "areaServed": "Monterey County, CA"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": 997,
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
             }
           },
           {
@@ -1045,6 +1057,27 @@
               "name": "SEO & Search Visibility",
               "description": "Technical and local SEO, Google Business Profile optimization, content strategy and AI search visibility in ChatGPT, Gemini and Perplexity.",
               "areaServed": "Monterey County, CA"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": 997,
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Websites",
+              "description": "Custom websites designed and built from scratch: fast, mobile-first and SEO-ready, with booking, contact forms and AI chat.",
+              "areaServed": "Monterey County, CA"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": 997,
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
             }
           },
           {
@@ -1054,6 +1087,12 @@
               "name": "AI Strategy & Roadmap",
               "description": "AI readiness assessment, use-case selection and a practical roadmap with ROI.",
               "areaServed": "Monterey County, CA"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": 997,
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
             }
           },
           {
@@ -1063,15 +1102,12 @@
               "name": "AI Training & Workshops",
               "description": "Hands-on AI training for owners and teams.",
               "areaServed": "Monterey County, CA"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Website Creation",
-              "description": "Fast, mobile-first websites with booking, contact forms and AI chat built in.",
-              "areaServed": "Monterey County, CA"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": 997,
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
             }
           },
           {
@@ -1081,10 +1117,47 @@
               "name": "AI Answering Service & Call Dispatch",
               "description": "Sarah answers every call 24/7 in English and Spanish, books appointments and routes or dispatches callers.",
               "areaServed": "Monterey County, CA"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": 997,
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Process Automation",
+              "description": "Email, booking, lead follow-up and workflow automation.",
+              "areaServed": "Monterey County, CA"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": 997,
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Analytics",
+              "description": "Business intelligence and reporting powered by AI.",
+              "areaServed": "Monterey County, CA"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": 997,
+              "priceCurrency": "USD",
+              "unitText": "MONTH"
             }
           }
         ]
-      }
+      },
+      "priceRange": "From $997/month"
     },
     {
       "@type": "WebSite",
@@ -1115,8 +1188,8 @@
             </div>
             <nav>
                 <a href="#home">Home</a>
-                <a href="#consulting">Consulting</a>
-                <a href="#services">Services</a>
+                <a href="#consulting">Core Services</a>
+                <a href="#services">More Services</a>
                 <a href="#try-sarah">Try Sarah</a>
                 <a href="#contact">Contact</a>
             </nav>
@@ -1134,8 +1207,8 @@
         </div>
     </header>
 <div class="mobile-menu" id="mobileMenu">
-  <a href="#consulting" onclick="document.getElementById('mobileMenu').classList.remove('open')">Consulting</a>
-  <a href="#services" onclick="document.getElementById('mobileMenu').classList.remove('open')">Services</a>
+  <a href="#consulting" onclick="document.getElementById('mobileMenu').classList.remove('open')">Core Services</a>
+  <a href="#services" onclick="document.getElementById('mobileMenu').classList.remove('open')">More Services</a>
   <a href="#try-sarah" onclick="document.getElementById('mobileMenu').classList.remove('open')">Try Sarah</a>
   <a href="#contact" onclick="document.getElementById('mobileMenu').classList.remove('open')">Contact</a>
   <button class="btn-mobile-book" onclick="window.location.href='booking.html'">Book Consultation</button>
@@ -1170,7 +1243,7 @@
     <section id="consulting">
         <div class="section-container">
             <div class="section-header reveal">
-                <p class="section-label">What we do best</p>
+                <p class="section-label">Core services</p>
                 <h2 class="section-title gradient-text" style="font-family:'Palatino Linotype','Book Antiqua',Palatino,'URW Palladio L',serif;">Consulting, Custom Software &amp; SEO</h2>
                 <p class="section-description">
                     Senior technical guidance, software tailored to your business, and the SEO that brings customers to it.
@@ -1178,7 +1251,7 @@
                 </p>
             </div>
 
-            <div class="grid-2">
+            <div class="grid-3">
                 <div class="card reveal" style="animation-delay:0.1s">
                     <div class="card-photo" style="background-image:url(images/cards/card-strategy.webp)" aria-hidden="true"></div>
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M10 120 C50 120 50 80 90 80 S130 40 170 35"/><path class="cm-route" pathLength="100" d="M10 120 C50 120 50 80 90 80 S130 40 170 35"/><circle class="cm-ms" cx="10" cy="120" r="4"/><circle class="cm-ms" cx="50" cy="100" r="4" style="animation-delay:0.75s"/><circle class="cm-ms" cx="90" cy="80" r="4" style="animation-delay:1.5s"/><circle class="cm-ms" cx="130" cy="59.4" r="4" style="animation-delay:2.25s"/><circle class="cm-ring" cx="170" cy="35" r="8"/><circle class="cm-ring" cx="170" cy="35" r="8" style="animation-delay:1.2s"/><circle class="node" cx="170" cy="35" r="7"/><circle cx="170" cy="35" r="2.5" fill="var(--accent2)"/></svg>
@@ -1221,18 +1294,144 @@
                         <li>AI search visibility: ChatGPT, Gemini, Perplexity</li>
                     </ul>
                 </div>
+            </div>
 
-                <div class="card reveal" style="animation-delay:0.4s">
+            <div class="reveal" style="margin-top:2.5rem;text-align:center;padding:1.5rem 1.25rem;border:1px solid var(--border);border-radius:14px;background:rgba(13,17,23,0.55);">
+                <p style="font-size:1.15rem;color:var(--text);margin-bottom:0.4rem;"><strong>Services start at $997/month</strong> and scale with what your business needs.</p>
+                <p style="font-size:0.95rem;color:#d3dce6;margin-bottom:1.1rem;">Every engagement is sized on a free 15-minute strategy call.</p>
+                <a href="booking.html" class="btn-primary" style="display:inline-block;text-decoration:none;">Book a free strategy call</a>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Client results: Google Business Profile before/after (styles: case-study.css, chart: case-study.js) -->
+    <section id="results">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <p class="section-label">Client results</p>
+                <h2 class="section-title gradient-text" style="font-family:'Palatino Linotype','Book Antiqua',Palatino,'URW Palladio L',serif;">More Customers Finding Them</h2>
+                <p class="section-description">
+                    A local towing company's Google Business Profile, before and after FirstPriority started working with them.
+                </p>
+            </div>
+
+            <div class="cs-wrap reveal">
+                <div class="cs-stats">
+                    <div class="mc-panel">
+                        <p class="mc-kicker">Profile interactions per month</p>
+                        <p class="cs-nums"><span class="cs-before">24</span><span class="cs-arrow" aria-label="to">&rarr;</span><span class="cs-after" data-count="121">121</span><span class="cs-unit">/ mo</span></p>
+                        <p class="cs-badge cyan"><span class="cs-up" aria-hidden="true">&#9650;</span>5&times; more</p>
+                    </div>
+                    <div class="mc-panel">
+                        <p class="mc-kicker">Direction requests per month</p>
+                        <p class="cs-nums"><span class="cs-before">0</span><span class="cs-arrow" aria-label="to">&rarr;</span><span class="cs-after" data-count="69">69</span><span class="cs-unit">/ mo</span></p>
+                        <p class="cs-badge"><span class="cs-up" aria-hidden="true">&#9650;</span>From none to 69 a month</p>
+                    </div>
+                </div>
+
+                <div class="mc-panel cs-chart">
+                    <p class="mc-kicker">Monthly activity, June to October 2026</p>
+                    <svg role="img" aria-label="Line chart. Profile interactions: 24 in June, 21 in July, then 98 in August, 129 in September and 136 in October. Direction requests: 0 in June and July, then 73 in August, 61 in September and 73 in October."></svg>
+                    <ul class="mc-legend cs-legend">
+                        <li><span class="sw" style="background:#00d4ff"></span>Profile interactions</li>
+                        <li><span class="sw" style="background:#00ff9d"></span>Direction requests</li>
+                        <li class="cs-fp-item"><a class="cs-fp-btn" href="https://firstpriority.ai">firstpriority.ai</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="mc-source">
+                Source: the client's Google Business Profile performance data (business name withheld). FirstPriority started working with them in July 2026, so before = June and after = August&ndash;October (July was the setup month).
+                Totals over the five months: 408 profile interactions and 207 direction requests. November is left out because the month is still in progress.
+            </p>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- Services -->
+    <section id="services">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <p class="section-label">Also offered</p>
+                <h2 class="section-title gradient-text" style="font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;">More Services</h2>
+                <p class="section-description">Beyond our core work, we also build and run these, sized to what your business needs.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card card-web reveal" style="animation-delay:0.05s">
+                    <div class="card-photo cp-a" style="background-image:url(images/cards/card-web-iwc.webp)" aria-hidden="true"></div>
+                    <div class="card-photo cp-b" style="background-image:url(images/cards/card-web-vm.webp)" aria-hidden="true"></div>
+                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><rect class="cm-win" pathLength="100" x="20" y="12" width="160" height="116" rx="6"/><path class="ln" d="M20 28 H180"/><circle class="node" cx="30" cy="20" r="2.5"/><circle class="node" cx="39" cy="20" r="2.5"/><circle class="node" cx="48" cy="20" r="2.5"/><rect class="cm-build" x="32" y="36" width="136" height="30" rx="3" style="animation-delay:0.5s"/><rect class="cm-type" x="32" y="74" width="96" height="5" rx="2" style="animation-delay:1s"/><rect class="cm-type" x="32" y="84" width="72" height="5" rx="2" style="animation-delay:1.3s"/><rect class="cm-build" x="140" y="74" width="28" height="24" rx="3" style="animation-delay:1.6s"/><rect class="cm-btn" x="32" y="100" width="46" height="14" rx="7"/><circle class="cm-click" cx="55" cy="107" r="8"/><path class="cm-cur" d="M55 107 L55 123 L59.5 118.5 L63 126 L66 124.5 L62.5 117 L68.5 117 Z"/></svg>
+                    <div class="card-icon"><svg viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="Website Creation"><defs><linearGradient id="webIconGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d4ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x="4" y="7" width="32" height="26" rx="4" fill="rgba(0,212,255,0.08)" stroke="url(#webIconGrad)" stroke-width="2.5"/><path d="M4 14 H36" stroke="url(#webIconGrad)" stroke-width="2"/><path d="M16 19 L12 23.5 L16 28 M24 19 L28 23.5 L24 28" fill="none" stroke="#00ff9d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h3 class="card-title">Custom Websites</h3>
+                    <p class="card-description">Custom websites designed and built from scratch: fast, mobile-first, SEO-ready from day one, with booking, contact forms and AI chat built in.</p>
+                </div>
+
+                <div class="card reveal" style="animation-delay:0.10s">
+                    <div class="card-photo" style="background-image:url(images/cards/card-advisory.webp)" aria-hidden="true"></div>
+                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M30 35 L100 20"/><path class="ln" d="M30 35 L100 55"/><path class="ln" d="M30 35 L100 90"/><path class="ln" d="M30 35 L100 125"/><path class="ln" d="M30 70 L100 20"/><path class="ln" d="M30 70 L100 55"/><path class="ln" d="M30 70 L100 90"/><path class="ln" d="M30 70 L100 125"/><path class="ln" d="M30 105 L100 20"/><path class="ln" d="M30 105 L100 55"/><path class="ln" d="M30 105 L100 90"/><path class="ln" d="M30 105 L100 125"/><path class="ln" d="M100 20 L170 50"/><path class="ln" d="M100 20 L170 90"/><path class="ln" d="M100 55 L170 50"/><path class="ln" d="M100 55 L170 90"/><path class="ln" d="M100 90 L170 50"/><path class="ln" d="M100 90 L170 90"/><path class="ln" d="M100 125 L170 50"/><path class="ln" d="M100 125 L170 90"/><path class="flow" pathLength="100" d="M30 35 L100 20"/><path class="flow" pathLength="100" d="M30 70 L100 90" style="animation-delay:0.2s"/><path class="flow" pathLength="100" d="M30 105 L100 20" style="animation-delay:0.4s"/><path class="flow alt" pathLength="100" d="M100 20 L170 90" style="animation-delay:0.6s"/><path class="flow alt" pathLength="100" d="M100 55 L170 90" style="animation-delay:0.8s"/><path class="flow alt" pathLength="100" d="M100 90 L170 90" style="animation-delay:1.0s"/><path class="flow alt" pathLength="100" d="M100 125 L170 90" style="animation-delay:1.2s"/><circle class="node blink" cx="30" cy="35" r="6"/><circle class="node blink" cx="30" cy="70" r="6"/><circle class="node blink" cx="30" cy="105" r="6"/><circle class="node blink" cx="100" cy="20" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="100" cy="55" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="100" cy="90" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="100" cy="125" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="170" cy="50" r="6" style="animation-delay:1.2s"/><circle class="node blink" cx="170" cy="90" r="6" style="animation-delay:1.2s"/></svg>
+                    <div class="card-icon"><img src="icons/icon_target_strategy.png" alt="AI Strategy &amp; Roadmap" width="40" height="40"></div>
+                    <h3 class="card-title">AI Strategy &amp; Roadmap</h3>
+                    <p class="card-description">A practical plan for where AI pays off in your business, in what order, and what it will return.</p>
+                </div>
+
+                <div class="card reveal" style="animation-delay:0.15s">
                     <div class="card-photo" style="background-image:url(images/cards/card-training.webp)" aria-hidden="true"></div>
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M30 35 L100 20"/><path class="ln" d="M30 35 L100 55"/><path class="ln" d="M30 35 L100 90"/><path class="ln" d="M30 35 L100 125"/><path class="ln" d="M30 70 L100 20"/><path class="ln" d="M30 70 L100 55"/><path class="ln" d="M30 70 L100 90"/><path class="ln" d="M30 70 L100 125"/><path class="ln" d="M30 105 L100 20"/><path class="ln" d="M30 105 L100 55"/><path class="ln" d="M30 105 L100 90"/><path class="ln" d="M30 105 L100 125"/><path class="ln" d="M100 20 L170 50"/><path class="ln" d="M100 20 L170 90"/><path class="ln" d="M100 55 L170 50"/><path class="ln" d="M100 55 L170 90"/><path class="ln" d="M100 90 L170 50"/><path class="ln" d="M100 90 L170 90"/><path class="ln" d="M100 125 L170 50"/><path class="ln" d="M100 125 L170 90"/><path class="flow" pathLength="100" d="M30 35 L100 20"/><path class="flow" pathLength="100" d="M30 70 L100 90" style="animation-delay:0.2s"/><path class="flow" pathLength="100" d="M30 105 L100 20" style="animation-delay:0.4s"/><path class="flow alt" pathLength="100" d="M100 20 L170 90" style="animation-delay:0.6s"/><path class="flow alt" pathLength="100" d="M100 55 L170 90" style="animation-delay:0.8s"/><path class="flow alt" pathLength="100" d="M100 90 L170 90" style="animation-delay:1.0s"/><path class="flow alt" pathLength="100" d="M100 125 L170 90" style="animation-delay:1.2s"/><circle class="node blink" cx="30" cy="35" r="6"/><circle class="node blink" cx="30" cy="70" r="6"/><circle class="node blink" cx="30" cy="105" r="6"/><circle class="node blink" cx="100" cy="20" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="100" cy="55" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="100" cy="90" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="100" cy="125" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="170" cy="50" r="6" style="animation-delay:1.2s"/><circle class="node blink" cx="170" cy="90" r="6" style="animation-delay:1.2s"/></svg>
-                    <div class="card-icon"><img src="icons/icon_book_training.png" alt="AI Strategy &amp; Training" width="40" height="40"></div>
-                    <h3 class="card-title">AI Strategy &amp; Training</h3>
-                    <p class="card-description">A practical plan for where AI pays off in your business, and hands-on training so your team can use it.</p>
-                    <ul class="card-list">
-                        <li>AI readiness &amp; use-case roadmap with ROI</li>
-                        <li>Executive and team AI workshops</li>
-                        <li>Prompt engineering &amp; LLM best practices</li>
-                    </ul>
+                    <div class="card-icon"><img src="icons/icon_book_training.png" alt="AI Training &amp; Workshops" width="40" height="40"></div>
+                    <h3 class="card-title">AI Training &amp; Workshops</h3>
+                    <p class="card-description">Hands-on AI training for owners and teams, from executive briefings to prompt engineering.</p>
+                </div>
+
+                <div class="card reveal" style="animation-delay:0.20s">
+                    <div class="card-photo" style="background-image:url(images/cards/card-dispatch.webp)" aria-hidden="true"></div>
+                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M28 70 H92"/><path class="ln" d="M92 70 L176 22"/><path class="ln" d="M92 70 L184 70"/><path class="ln" d="M92 70 L176 118"/><path class="flow" pathLength="100" d="M28 70 H92"/><path class="flow alt" pathLength="100" d="M92 70 L176 22" style="animation-delay:0.6s"/><path class="flow grn" pathLength="100" d="M92 70 L184 70" style="animation-delay:1.2s"/><path class="flow" pathLength="100" d="M92 70 L176 118" style="animation-delay:1.8s"/><circle class="node blink" cx="176" cy="22" r="6" style="animation-delay:1.2s"/><circle class="node blink" cx="184" cy="70" r="6" style="animation-delay:1.8s"/><circle class="node blink" cx="176" cy="118" r="6" style="animation-delay:2.4s"/><circle class="cm-ring" cx="28" cy="70" r="9"/><circle class="cm-ring" cx="28" cy="70" r="9" style="animation-delay:1.2s"/><circle class="node" cx="28" cy="70" r="8"/><circle cx="28" cy="70" r="3" fill="var(--accent2)"/><circle class="cm-hub" cx="92" cy="70" r="8"/></svg>
+                    <div class="card-icon"><img src="icons/icon_headset_callrouting.png" alt="Call Routing &amp; Dispatch" width="40" height="40"></div>
+                    <h3 class="card-title">AI Answering &amp; Dispatch</h3>
+                    <p class="card-description">AI voice agents that answer every call, qualify the caller, and route or dispatch to the right person or job in real time — bilingual, 24/7, and never sends a lead to voicemail.</p>
+                </div>
+
+                <div class="card reveal" style="animation-delay:0.25s">
+                    <div class="card-photo card-photo-bright" style="background-image:url(images/cards/card-automation-dashboard.webp)" aria-hidden="true"></div>
+                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><circle class="ln" cx="110" cy="70" r="48"/><circle class="flow" pathLength="100" cx="110" cy="70" r="48"/><circle class="flow alt" pathLength="100" cx="110" cy="70" r="48" style="animation-delay:0.8s"/><circle class="flow grn" pathLength="100" cx="110" cy="70" r="48" style="animation-delay:1.6s"/><circle class="node blink" cx="110" cy="22" r="6"/><circle class="node blink" cx="158" cy="70" r="6" style="animation-delay:0.75s"/><circle class="node blink" cx="110" cy="118" r="6" style="animation-delay:1.5s"/><circle class="node blink" cx="62" cy="70" r="6" style="animation-delay:2.25s"/><g transform="translate(110 70)"><path class="cm-gear ccw" d="M15.0 0.0 L19.8 2.8 L18.5 7.7 L12.9 7.6 L10.6 10.6 L12.0 16.0 L7.7 18.5 L3.7 14.5 L0.0 15.0 L-2.8 19.8 L-7.7 18.5 L-7.6 12.9 L-10.6 10.6 L-16.0 12.0 L-18.5 7.7 L-14.5 3.7 L-15.0 0.0 L-19.8 -2.8 L-18.5 -7.7 L-12.9 -7.6 L-10.6 -10.6 L-12.0 -16.0 L-7.7 -18.5 L-3.7 -14.5 L-0.0 -15.0 L2.8 -19.8 L7.7 -18.5 L7.6 -12.9 L10.6 -10.6 L16.0 -12.0 L18.5 -7.7 L14.5 -3.7Z"/></g><circle class="node" cx="110" cy="70" r="5"/></svg>
+                    <div class="card-icon"><img src="icons/icon_refresh_automation.png" alt="Process Automation" width="40" height="40"></div>
+                    <h3 class="card-title">Process Automation</h3>
+                    <p class="card-description">Intelligent automation to streamline operations and reduce costs</p>
+                </div>
+
+                <div class="card reveal" style="animation-delay:0.30s">
+                    <div class="card-photo" style="background-image:url(images/cards/card-analytics.webp)" aria-hidden="true"></div>
+                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M15 125 H190"/><rect class="cm-bar" x="22" y="85" width="16" height="40" rx="2"/><rect class="cm-bar" x="50" y="63" width="16" height="62" rx="2" style="animation-delay:0.15s"/><rect class="cm-bar" x="78" y="75" width="16" height="50" rx="2" style="animation-delay:0.3s"/><rect class="cm-bar" x="106" y="47" width="16" height="78" rx="2" style="animation-delay:0.45s"/><rect class="cm-bar" x="134" y="55" width="16" height="70" rx="2" style="animation-delay:0.6s"/><rect class="cm-bar" x="162" y="27" width="16" height="98" rx="2" style="animation-delay:0.75s"/><path class="cm-route" pathLength="100" d="M30 77 L58 55 L86 67 L114 39 L142 47 L170 19"/></svg>
+                    <div class="card-icon"><img src="icons/icon_chart_analytics.png" alt="Data Analytics" width="40" height="40"></div>
+                    <h3 class="card-title">Data Analytics</h3>
+                    <p class="card-description">Advanced analytics and business intelligence powered by AI</p>
+                </div>
+
+                <div class="card reveal" style="animation-delay:0.35s">
+                    <div class="card-photo" style="background-image:url(images/cards/card-nlp-chat.webp)" aria-hidden="true"></div>
+                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><rect class="cm-bub" x="15" y="12" width="110" height="30" rx="12"/><rect class="cm-bub alt" x="75" y="54" width="110" height="30" rx="12" style="animation-delay:1s"/><rect class="cm-bub" x="15" y="96" width="62" height="30" rx="12" style="animation-delay:2s"/><path class="ln" d="M28 24 H100 M28 31 H80 M88 66 H170 M88 73 H150"/><circle class="cm-dot" cx="33" cy="111" r="3"/><circle class="cm-dot" cx="46" cy="111" r="3" style="animation-delay:0.15s"/><circle class="cm-dot" cx="59" cy="111" r="3" style="animation-delay:0.3s"/></svg>
+                    <div class="card-icon"><img src="icons/icon_chat_nlp.png" alt="Natural Language Processing" width="40" height="40"></div>
+                    <h3 class="card-title">Natural Language Processing</h3>
+                    <p class="card-description">Chatbots, sentiment analysis, and document processing solutions</p>
+                </div>
+
+                <div class="card reveal" style="animation-delay:0.40s">
+                    <div class="card-photo" style="background-image:url(images/cards/card-ml.webp)" aria-hidden="true"></div>
+                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="cm-rock" d="M45 130 L175 20"/><circle class="cm-pt" cx="40" cy="40" r="4" fill="var(--accent)"/><circle class="cm-pt" cx="65" cy="28" r="4" fill="var(--accent)" style="animation-delay:0.3s"/><circle class="cm-pt" cx="35" cy="72" r="4" fill="var(--accent)" style="animation-delay:0.6s"/><circle class="cm-pt" cx="72" cy="58" r="4" fill="var(--accent)" style="animation-delay:0.9s"/><circle class="cm-pt" cx="55" cy="95" r="4" fill="var(--accent)" style="animation-delay:1.2s"/><circle class="cm-pt" cx="95" cy="35" r="4" fill="var(--accent)" style="animation-delay:1.5s"/><circle class="cm-pt" cx="135" cy="105" r="4" fill="var(--accent3)" style="animation-delay:0.15s"/><circle class="cm-pt" cx="158" cy="82" r="4" fill="var(--accent3)" style="animation-delay:0.45s"/><circle class="cm-pt" cx="165" cy="115" r="4" fill="var(--accent3)" style="animation-delay:0.75s"/><circle class="cm-pt" cx="118" cy="124" r="4" fill="var(--accent3)" style="animation-delay:1.05s"/><circle class="cm-pt" cx="182" cy="98" r="4" fill="var(--accent3)" style="animation-delay:1.35s"/><circle class="cm-pt" cx="140" cy="70" r="4" fill="var(--accent3)" style="animation-delay:1.65s"/><circle class="cm-ring" cx="178" cy="30" r="6"/><circle cx="178" cy="30" r="3.5" fill="var(--accent2)"/></svg>
+                    <div class="card-icon"><img src="icons/icon_robot_ml.png" alt="Machine Learning" width="40" height="40"></div>
+                    <h3 class="card-title">Machine Learning</h3>
+                    <p class="card-description">Custom ML models for prediction, classification, and anomaly detection</p>
+                </div>
+
+                <div class="card reveal" style="animation-delay:0.45s">
+                    <div class="card-photo" style="background-image:url(images/cards/card-recommend.webp)" aria-hidden="true"></div>
+                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M40 70 L130 26"/><path class="ln" d="M40 70 L130 70"/><path class="ln" d="M40 70 L130 114"/><path class="flow" pathLength="100" d="M40 70 L130 26"/><path class="flow alt" pathLength="100" d="M40 70 L130 70" style="animation-delay:0.8s"/><path class="flow grn" pathLength="100" d="M40 70 L130 114" style="animation-delay:1.6s"/><rect class="cm-item" x="130" y="12" width="56" height="28" rx="5" style="animation-delay:0.5s"/><rect class="cm-item" x="130" y="56" width="56" height="28" rx="5" style="animation-delay:1.5s"/><rect class="cm-item" x="130" y="100" width="56" height="28" rx="5" style="animation-delay:2.5s"/><circle class="cm-hub" cx="40" cy="70" r="10"/></svg>
+                    <div class="card-icon"><img src="icons/icon_target2_recommendation.png" alt="Recommendation Systems" width="40" height="40"></div>
+                    <h3 class="card-title">Recommendation Systems</h3>
+                    <p class="card-description">Personalized recommendations to enhance customer experience</p>
                 </div>
             </div>
         </div>
@@ -1298,138 +1497,13 @@
             <div class="mc-bridge reveal">
                 <p class="mc-bridge-text">
                     <strong>Missed calls are just one leak.</strong>
-                    Our AI consulting team finds the rest: we map where your business loses time and customers,
-                    then build the strategy, automation and training to fix it.
+                    Our technical consulting finds the rest: we map where your business loses time and customers,
+                    then build the software, automation and SEO to fix it.
                 </p>
                 <div class="mc-bridge-actions">
-                    <a href="#consulting" class="btn-primary">Explore AI consulting</a>
+                    <a href="#consulting" class="btn-primary">Explore our core services</a>
                     <a href="booking.html" class="btn-primary btn-shine">Book Now</a>
                     <a href="#try-sarah" class="btn-secondary">Hear Sarah answer</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <hr class="section-divider">
-
-    <!-- Client results: Google Business Profile before/after (styles: case-study.css, chart: case-study.js) -->
-    <section id="results">
-        <div class="section-container">
-            <div class="section-header reveal">
-                <p class="section-label">Client results</p>
-                <h2 class="section-title gradient-text" style="font-family:'Palatino Linotype','Book Antiqua',Palatino,'URW Palladio L',serif;">More Customers Finding Them</h2>
-                <p class="section-description">
-                    A local towing company's Google Business Profile, before and after FirstPriority started working with them.
-                </p>
-            </div>
-
-            <div class="cs-wrap reveal">
-                <div class="cs-stats">
-                    <div class="mc-panel">
-                        <p class="mc-kicker">Profile interactions per month</p>
-                        <p class="cs-nums"><span class="cs-before">24</span><span class="cs-arrow" aria-label="to">&rarr;</span><span class="cs-after" data-count="121">121</span><span class="cs-unit">/ mo</span></p>
-                        <p class="cs-badge cyan"><span class="cs-up" aria-hidden="true">&#9650;</span>5&times; more</p>
-                    </div>
-                    <div class="mc-panel">
-                        <p class="mc-kicker">Direction requests per month</p>
-                        <p class="cs-nums"><span class="cs-before">0</span><span class="cs-arrow" aria-label="to">&rarr;</span><span class="cs-after" data-count="69">69</span><span class="cs-unit">/ mo</span></p>
-                        <p class="cs-badge"><span class="cs-up" aria-hidden="true">&#9650;</span>From none to 69 a month</p>
-                    </div>
-                </div>
-
-                <div class="mc-panel cs-chart">
-                    <p class="mc-kicker">Monthly activity, June to October 2026</p>
-                    <svg role="img" aria-label="Line chart. Profile interactions: 24 in June, 21 in July, then 98 in August, 129 in September and 136 in October. Direction requests: 0 in June and July, then 73 in August, 61 in September and 73 in October."></svg>
-                    <ul class="mc-legend cs-legend">
-                        <li><span class="sw" style="background:#00d4ff"></span>Profile interactions</li>
-                        <li><span class="sw" style="background:#00ff9d"></span>Direction requests</li>
-                        <li class="cs-fp-item"><a class="cs-fp-btn" href="https://firstpriority.ai">firstpriority.ai</a></li>
-                    </ul>
-                </div>
-            </div>
-
-            <p class="mc-source">
-                Source: the client's Google Business Profile performance data (business name withheld). FirstPriority started working with them in July 2026, so before = June and after = August&ndash;October (July was the setup month).
-                Totals over the five months: 408 profile interactions and 207 direction requests. November is left out because the month is still in progress.
-            </p>
-        </div>
-    </section>
-
-    <hr class="section-divider">
-
-    <!-- Services -->
-    <section id="services">
-        <div class="section-container">
-            <div class="section-header reveal">
-                <p class="section-label">What we build</p>
-                <h2 class="section-title gradient-text" style="font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;">AI Services</h2>
-                <p class="section-description">Comprehensive AI solutions tailored to your industry and business needs</p>
-            </div>
-
-            <div class="grid-3">
-                <div class="card reveal" style="animation-delay:0.05s">
-                    <div class="card-photo" style="background-image:url(images/cards/card-seo.webp)" aria-hidden="true"></div>
-                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><rect class="cm-row" x="40" y="14" width="110" height="20" rx="4"/><path class="ln" d="M50 21 H120 M50 27 H95"/><circle class="node" cx="24" cy="24" r="5"/><rect class="cm-row" x="40" y="44" width="110" height="20" rx="4"/><path class="ln" d="M50 51 H112 M50 57 H90"/><circle class="node" cx="24" cy="54" r="5"/><rect class="cm-row" x="40" y="74" width="110" height="20" rx="4"/><path class="ln" d="M50 81 H104 M50 87 H85"/><circle class="node" cx="24" cy="84" r="5"/><rect class="cm-row" x="40" y="104" width="110" height="20" rx="4"/><path class="ln" d="M50 111 H96 M50 117 H80"/><circle class="node" cx="24" cy="114" r="5"/><rect class="cm-climb" x="40" y="104" width="110" height="20" rx="4"/><circle class="cm-ms" cx="24" cy="24" r="5" style="animation-delay:4.4s"/><g class="cm-mag"><circle cx="172" cy="30" r="14"/><path d="M182 40 L194 52"/></g></svg>
-                    <div class="card-icon"><svg viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="SEO &amp; Search Visibility"><defs><linearGradient id="seoIconGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d4ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><circle cx="17" cy="17" r="11" fill="rgba(0,212,255,0.08)" stroke="url(#seoIconGrad)" stroke-width="3"/><path d="M25 25 L35 35" stroke="url(#seoIconGrad)" stroke-width="4" stroke-linecap="round"/><path d="M12 21 V18 M17 21 V14 M22 21 V11" stroke="#00ff9d" stroke-width="2.5" stroke-linecap="round"/></svg></div>
-                    <h3 class="card-title">SEO &amp; Search Visibility</h3>
-                    <p class="card-description">We handle technical SEO audits, local SEO, Google Business Profile optimization, and content strategy. We also build your AI search visibility, so ChatGPT, Gemini, and Perplexity recommend you — not just Google.</p>
-                </div>
-                <div class="card reveal" style="animation-delay:0.1s">
-                    <div class="card-photo" style="background-image:url(images/cards/card-nlp-chat.webp)" aria-hidden="true"></div>
-                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><rect class="cm-bub" x="15" y="12" width="110" height="30" rx="12"/><rect class="cm-bub alt" x="75" y="54" width="110" height="30" rx="12" style="animation-delay:1s"/><rect class="cm-bub" x="15" y="96" width="62" height="30" rx="12" style="animation-delay:2s"/><path class="ln" d="M28 24 H100 M28 31 H80 M88 66 H170 M88 73 H150"/><circle class="cm-dot" cx="33" cy="111" r="3"/><circle class="cm-dot" cx="46" cy="111" r="3" style="animation-delay:0.15s"/><circle class="cm-dot" cx="59" cy="111" r="3" style="animation-delay:0.3s"/></svg>
-                    <div class="card-icon"><img src="icons/icon_chat_nlp.png" alt="Natural Language Processing" width="40" height="40"></div>
-                    <h3 class="card-title">Natural Language Processing</h3>
-                    <p class="card-description">Chatbots, sentiment analysis, and document processing solutions</p>
-                </div>
-                <div class="card reveal" style="animation-delay:0.15s">
-                    <div class="card-photo" style="background-image:url(images/cards/card-ml.webp)" aria-hidden="true"></div>
-                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="cm-rock" d="M45 130 L175 20"/><circle class="cm-pt" cx="40" cy="40" r="4" fill="var(--accent)"/><circle class="cm-pt" cx="65" cy="28" r="4" fill="var(--accent)" style="animation-delay:0.3s"/><circle class="cm-pt" cx="35" cy="72" r="4" fill="var(--accent)" style="animation-delay:0.6s"/><circle class="cm-pt" cx="72" cy="58" r="4" fill="var(--accent)" style="animation-delay:0.9s"/><circle class="cm-pt" cx="55" cy="95" r="4" fill="var(--accent)" style="animation-delay:1.2s"/><circle class="cm-pt" cx="95" cy="35" r="4" fill="var(--accent)" style="animation-delay:1.5s"/><circle class="cm-pt" cx="135" cy="105" r="4" fill="var(--accent3)" style="animation-delay:0.15s"/><circle class="cm-pt" cx="158" cy="82" r="4" fill="var(--accent3)" style="animation-delay:0.45s"/><circle class="cm-pt" cx="165" cy="115" r="4" fill="var(--accent3)" style="animation-delay:0.75s"/><circle class="cm-pt" cx="118" cy="124" r="4" fill="var(--accent3)" style="animation-delay:1.05s"/><circle class="cm-pt" cx="182" cy="98" r="4" fill="var(--accent3)" style="animation-delay:1.35s"/><circle class="cm-pt" cx="140" cy="70" r="4" fill="var(--accent3)" style="animation-delay:1.65s"/><circle class="cm-ring" cx="178" cy="30" r="6"/><circle cx="178" cy="30" r="3.5" fill="var(--accent2)"/></svg>
-                    <div class="card-icon"><img src="icons/icon_robot_ml.png" alt="Machine Learning" width="40" height="40"></div>
-                    <h3 class="card-title">Machine Learning</h3>
-                    <p class="card-description">Custom ML models for prediction, classification, and anomaly detection</p>
-                </div>
-                <div class="card card-web reveal" style="animation-delay:0.2s">
-                    <div class="card-photo cp-a" style="background-image:url(images/cards/card-web-iwc.webp)" aria-hidden="true"></div>
-                    <div class="card-photo cp-b" style="background-image:url(images/cards/card-web-vm.webp)" aria-hidden="true"></div>
-                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><rect class="cm-win" pathLength="100" x="20" y="12" width="160" height="116" rx="6"/><path class="ln" d="M20 28 H180"/><circle class="node" cx="30" cy="20" r="2.5"/><circle class="node" cx="39" cy="20" r="2.5"/><circle class="node" cx="48" cy="20" r="2.5"/><rect class="cm-build" x="32" y="36" width="136" height="30" rx="3" style="animation-delay:0.5s"/><rect class="cm-type" x="32" y="74" width="96" height="5" rx="2" style="animation-delay:1s"/><rect class="cm-type" x="32" y="84" width="72" height="5" rx="2" style="animation-delay:1.3s"/><rect class="cm-build" x="140" y="74" width="28" height="24" rx="3" style="animation-delay:1.6s"/><rect class="cm-btn" x="32" y="100" width="46" height="14" rx="7"/><circle class="cm-click" cx="55" cy="107" r="8"/><path class="cm-cur" d="M55 107 L55 123 L59.5 118.5 L63 126 L66 124.5 L62.5 117 L68.5 117 Z"/></svg>
-                    <div class="card-icon"><svg viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="Website Creation"><defs><linearGradient id="webIconGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d4ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x="4" y="7" width="32" height="26" rx="4" fill="rgba(0,212,255,0.08)" stroke="url(#webIconGrad)" stroke-width="2.5"/><path d="M4 14 H36" stroke="url(#webIconGrad)" stroke-width="2"/><path d="M16 19 L12 23.5 L16 28 M24 19 L28 23.5 L24 28" fill="none" stroke="#00ff9d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-                    <h3 class="card-title">Website Creation</h3>
-                    <p class="card-description">Fast, mobile-first websites built to convert — custom design, SEO-ready from day one, with booking, contact forms, and AI chat built right in.</p>
-                </div>
-                <div class="card reveal" style="animation-delay:0.25s">
-                    <div class="card-photo" style="background-image:url(images/cards/card-analytics.webp)" aria-hidden="true"></div>
-                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M15 125 H190"/><rect class="cm-bar" x="22" y="85" width="16" height="40" rx="2"/><rect class="cm-bar" x="50" y="63" width="16" height="62" rx="2" style="animation-delay:0.15s"/><rect class="cm-bar" x="78" y="75" width="16" height="50" rx="2" style="animation-delay:0.3s"/><rect class="cm-bar" x="106" y="47" width="16" height="78" rx="2" style="animation-delay:0.45s"/><rect class="cm-bar" x="134" y="55" width="16" height="70" rx="2" style="animation-delay:0.6s"/><rect class="cm-bar" x="162" y="27" width="16" height="98" rx="2" style="animation-delay:0.75s"/><path class="cm-route" pathLength="100" d="M30 77 L58 55 L86 67 L114 39 L142 47 L170 19"/></svg>
-                    <div class="card-icon"><img src="icons/icon_chart_analytics.png" alt="Data Analytics" width="40" height="40"></div>
-                    <h3 class="card-title">Data Analytics</h3>
-                    <p class="card-description">Advanced analytics and business intelligence powered by AI</p>
-                </div>
-                <div class="card reveal" style="animation-delay:0.3s">
-                    <div class="card-photo card-photo-bright" style="background-image:url(images/cards/card-automation-dashboard.webp)" aria-hidden="true"></div>
-                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><circle class="ln" cx="110" cy="70" r="48"/><circle class="flow" pathLength="100" cx="110" cy="70" r="48"/><circle class="flow alt" pathLength="100" cx="110" cy="70" r="48" style="animation-delay:0.8s"/><circle class="flow grn" pathLength="100" cx="110" cy="70" r="48" style="animation-delay:1.6s"/><circle class="node blink" cx="110" cy="22" r="6"/><circle class="node blink" cx="158" cy="70" r="6" style="animation-delay:0.75s"/><circle class="node blink" cx="110" cy="118" r="6" style="animation-delay:1.5s"/><circle class="node blink" cx="62" cy="70" r="6" style="animation-delay:2.25s"/><g transform="translate(110 70)"><path class="cm-gear ccw" d="M15.0 0.0 L19.8 2.8 L18.5 7.7 L12.9 7.6 L10.6 10.6 L12.0 16.0 L7.7 18.5 L3.7 14.5 L0.0 15.0 L-2.8 19.8 L-7.7 18.5 L-7.6 12.9 L-10.6 10.6 L-16.0 12.0 L-18.5 7.7 L-14.5 3.7 L-15.0 0.0 L-19.8 -2.8 L-18.5 -7.7 L-12.9 -7.6 L-10.6 -10.6 L-12.0 -16.0 L-7.7 -18.5 L-3.7 -14.5 L-0.0 -15.0 L2.8 -19.8 L7.7 -18.5 L7.6 -12.9 L10.6 -10.6 L16.0 -12.0 L18.5 -7.7 L14.5 -3.7Z"/></g><circle class="node" cx="110" cy="70" r="5"/></svg>
-                    <div class="card-icon"><img src="icons/icon_refresh_automation.png" alt="Process Automation" width="40" height="40"></div>
-                    <h3 class="card-title">Process Automation</h3>
-                    <p class="card-description">Intelligent automation to streamline operations and reduce costs</p>
-                </div>
-                <div class="card reveal" style="animation-delay:0.35s">
-                    <div class="card-photo" style="background-image:url(images/cards/card-recommend.webp)" aria-hidden="true"></div>
-                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M40 70 L130 26"/><path class="ln" d="M40 70 L130 70"/><path class="ln" d="M40 70 L130 114"/><path class="flow" pathLength="100" d="M40 70 L130 26"/><path class="flow alt" pathLength="100" d="M40 70 L130 70" style="animation-delay:0.8s"/><path class="flow grn" pathLength="100" d="M40 70 L130 114" style="animation-delay:1.6s"/><rect class="cm-item" x="130" y="12" width="56" height="28" rx="5" style="animation-delay:0.5s"/><rect class="cm-item" x="130" y="56" width="56" height="28" rx="5" style="animation-delay:1.5s"/><rect class="cm-item" x="130" y="100" width="56" height="28" rx="5" style="animation-delay:2.5s"/><circle class="cm-hub" cx="40" cy="70" r="10"/></svg>
-                    <div class="card-icon"><img src="icons/icon_target2_recommendation.png" alt="Recommendation Systems" width="40" height="40"></div>
-                    <h3 class="card-title">Recommendation Systems</h3>
-                    <p class="card-description">Personalized recommendations to enhance customer experience</p>
-                </div>
-                <div class="card reveal" style="animation-delay:0.4s">
-                    <div class="card-photo" style="background-image:url(images/cards/card-dispatch.webp)" aria-hidden="true"></div>
-                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M28 70 H92"/><path class="ln" d="M92 70 L176 22"/><path class="ln" d="M92 70 L184 70"/><path class="ln" d="M92 70 L176 118"/><path class="flow" pathLength="100" d="M28 70 H92"/><path class="flow alt" pathLength="100" d="M92 70 L176 22" style="animation-delay:0.6s"/><path class="flow grn" pathLength="100" d="M92 70 L184 70" style="animation-delay:1.2s"/><path class="flow" pathLength="100" d="M92 70 L176 118" style="animation-delay:1.8s"/><circle class="node blink" cx="176" cy="22" r="6" style="animation-delay:1.2s"/><circle class="node blink" cx="184" cy="70" r="6" style="animation-delay:1.8s"/><circle class="node blink" cx="176" cy="118" r="6" style="animation-delay:2.4s"/><circle class="cm-ring" cx="28" cy="70" r="9"/><circle class="cm-ring" cx="28" cy="70" r="9" style="animation-delay:1.2s"/><circle class="node" cx="28" cy="70" r="8"/><circle cx="28" cy="70" r="3" fill="var(--accent2)"/><circle class="cm-hub" cx="92" cy="70" r="8"/></svg>
-                    <div class="card-icon"><img src="icons/icon_headset_callrouting.png" alt="Call Routing &amp; Dispatch" width="40" height="40"></div>
-                    <h3 class="card-title">Call Routing & Dispatch</h3>
-                    <p class="card-description">AI voice agents that answer every call, qualify the caller, and route or dispatch to the right person or job in real time — bilingual, 24/7, and never sends a lead to voicemail.</p>
-                </div>
-                <div class="card reveal" style="animation-delay:0.45s">
-                    <div class="card-photo" style="background-image:url(images/cards/card-consult.webp)" aria-hidden="true"></div>
-                    <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M40 30 L160 30"/><path class="ln" d="M160 30 L100 115"/><path class="ln" d="M100 115 L40 30"/><path class="flow" pathLength="100" d="M40 30 L160 30"/><path class="flow alt" pathLength="100" d="M160 30 L100 115" style="animation-delay:0.8s"/><path class="flow grn" pathLength="100" d="M100 115 L40 30" style="animation-delay:1.6s"/><rect class="cm-item" x="15" y="15" width="50" height="30" rx="5"/><rect class="cm-item" x="135" y="15" width="50" height="30" rx="5" style="animation-delay:1s"/><rect class="cm-item" x="75" y="100" width="50" height="30" rx="5" style="animation-delay:2s"/><circle class="cm-hub" cx="100" cy="58" r="6"/></svg>
-                    <div class="card-icon"><img src="icons/icon_brain_techconsult.png" alt="Tech Consultation" width="40" height="40"></div>
-                    <h3 class="card-title">Tech Consultation</h3>
-                    <p class="card-description">Hands-on technical guidance on your stack, integrations, and automation roadmap — from picking the right tools to wiring them together so your systems actually talk to each other.</p>
                 </div>
             </div>
         </div>
@@ -1468,7 +1542,7 @@
                 <p class="section-label" style="justify-content:center;">Ready to deploy</p>
                 <h2 class="section-title gradient-text" style="font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;">Get Started Today</h2>
                 <p class="section-description" style="margin: 0 auto 2rem; text-align:center;">
-                    Ready to transform your business with AI? Schedule a free 15-minute consultation to discuss your needs.
+                    Tell us what you need. Services start at $997/month and scale with your needs; we size every engagement on a free 15-minute consultation.
                 </p>
                 <form id="contactForm" style="max-width:32rem;margin:0 auto 2rem;text-align:left;" onsubmit="return submitContactForm(event)">
                     <input type="text" id="cfName" placeholder="Name" required style="width:100%;margin-bottom:0.75rem;padding:0.75rem 1rem;background:rgba(13,17,23,0.6);border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:0.95rem;">
@@ -1516,7 +1590,7 @@
                     </a>
                 </div>
             </div>
-            <div class="footer-copyright">© 2025 FirstPriority.AI</div>
+            <div class="footer-copyright">© 2026 FirstPriority.AI</div>
         </div>
     <a href="https://www.linkedin.com/in/first-priorityai-188ab1411/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:0.5rem 1.25rem;border:1px solid #1e2d3d;border-radius:6px;color:#d3dce6;text-decoration:none;font-size:0.85rem;letter-spacing:0.05em;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.borderColor='#00d4ff';this.style.color='#00d4ff'" onmouseout="this.style.borderColor='#1e2d3d';this.style.color='#d3dce6'"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
 </footer>
