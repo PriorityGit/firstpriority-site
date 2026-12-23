@@ -131,3 +131,6 @@ header .status-badge .pulse{background:#3ecf7f;box-shadow:0 0 8px #3ecf7f}
 body::before{inset:-6%!important;width:auto!important;height:auto!important;animation:curves-sway 18s ease-in-out infinite alternate!important}
 @keyframes curves-sway{from{transform:translate(-2%,-1.5%) rotate(-.6deg)}to{transform:translate(2%,1.5%) rotate(.8deg)}}
 @media(prefers-reduced-motion:reduce){.hero::before,#try-sarah::before,#contact::before,body::before{animation:none!important}}
+/* slight black outline on the header text; the headline uses a filter so its moving shine stays visible */
+.hero-label,.hero-tagline,.hero-description{-webkit-text-stroke:2px #000;paint-order:stroke fill;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.hero-title{filter:drop-shadow(1px 0 0 #000) drop-shadow(-1px 0 0 #000) drop-shadow(0 1px 0 #000) drop-shadow(0 -1px 0 #000);text-shadow:none}
