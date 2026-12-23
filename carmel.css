@@ -33,7 +33,7 @@ header .status-badge{text-transform:none;letter-spacing:.01em;font-size:.88rem;b
 .hero .btn-secondary{background:rgba(14,20,36,.45);color:#f4efe5}.hero .btn-secondary:hover{color:var(--gold2)}
 
 /* hero photo */
-.hero{color:var(--text);background:linear-gradient(180deg,rgba(14,20,36,.62),rgba(14,20,36,.72)),url(images/carmel/hero.webp) center 45%/cover no-repeat,var(--navy);padding-top:7rem;padding-bottom:4rem}
+.hero{color:var(--text);background:var(--navy);padding-top:7rem;padding-bottom:4rem}
 .hero-label,.section-label,.page-label{letter-spacing:.16em;font-weight:700;font-size:.86rem}.hero-label::before{display:none}
 .hero-title,.section-title,.page-title,main h1{font-family:var(--serif)!important;font-weight:600!important;letter-spacing:.005em!important}
 .hero-title{font-size:clamp(2.5rem,calc((100vw - 4rem)/11),5.6rem);line-height:1.04;text-shadow:0 2px 18px rgba(0,0,0,.45)}.hero-title::before{display:none}
@@ -59,8 +59,7 @@ header .status-badge{text-transform:none;letter-spacing:.01em;font-size:.88rem;b
 .card-icon{border-radius:50%;background:var(--navy);border-color:var(--gold2);box-shadow:none}.card:hover .card-icon{border-color:var(--gold);box-shadow:none}
 .card-icon img,.card-icon svg{width:32px;height:32px;filter:grayscale(1) sepia(1) saturate(1.9) hue-rotate(-6deg) brightness(1.35)}
 /* photo bands */
-#try-sarah,#contact{background:linear-gradient(rgba(14,20,36,.5),rgba(14,20,36,.62)),url(images/carmel/coast.webp) center/cover no-repeat}
-#contact{background-image:linear-gradient(rgba(14,20,36,.42),rgba(14,20,36,.6)),url(images/carmel/tree.webp)}
+#try-sarah,#contact{background:var(--navy)}
 
 /* charts */
 .mc-hero,.cs-nums,.mc-tip b{font-family:var(--serif)!important}.mc-hero,.cs-after{font-size:clamp(3rem,7vw,3.7rem)}.cs-before{font-size:1.9rem}
@@ -123,3 +122,12 @@ header .status-badge .pulse{background:#3ecf7f;box-shadow:0 0 8px #3ecf7f}
 #slots button.slot{white-space:nowrap}#slots button.slot.selected{background:#121a2b;border-color:#121a2b;color:#fff}
 .back-link{white-space:nowrap}
 @media(max-width:480px){#slots button.slot{font-size:.84rem;padding:.6rem .1rem}.back-link{font-size:.88rem}.fp-brand:has(+.back-link) img{height:28px}.fp-brand:has(+.back-link) span{font-size:22px;line-height:28px}}
+/* slow, slight background motion: the photos drift and the gold curves sway */
+.hero,#try-sarah,#contact{position:relative;overflow:hidden;isolation:isolate}
+.hero::before,#try-sarah::before,#contact::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(14,20,36,.62),rgba(14,20,36,.72)),url(images/carmel/hero.webp) center 45%/cover no-repeat;transform:scale(1.02);animation:photo-drift 26s ease-in-out infinite alternate}
+#try-sarah::before{background:linear-gradient(rgba(14,20,36,.5),rgba(14,20,36,.62)),url(images/carmel/coast.webp) center/cover no-repeat;animation-direction:alternate-reverse}
+#contact::before{background:linear-gradient(rgba(14,20,36,.42),rgba(14,20,36,.6)),url(images/carmel/tree.webp) center/cover no-repeat}
+@keyframes photo-drift{from{transform:scale(1.02)}to{transform:scale(1.1) translate(-1.8%,1.2%)}}
+body::before{inset:-6%!important;width:auto!important;height:auto!important;animation:curves-sway 18s ease-in-out infinite alternate!important}
+@keyframes curves-sway{from{transform:translate(-2%,-1.5%) rotate(-.6deg)}to{transform:translate(2%,1.5%) rotate(.8deg)}}
+@media(prefers-reduced-motion:reduce){.hero::before,#try-sarah::before,#contact::before,body::before{animation:none!important}}
