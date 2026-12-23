@@ -134,3 +134,4 @@ body::before{inset:-6%!important;width:auto!important;height:auto!important;anim
 /* slight black outline on the header text; the headline uses a filter so its moving shine stays visible */
 .hero-label,.hero-tagline,.hero-description{-webkit-text-stroke:2px #000;paint-order:stroke fill;text-shadow:0 1px 6px rgba(0,0,0,.45)}
 .hero-title{filter:drop-shadow(1px 0 0 #000) drop-shadow(-1px 0 0 #000) drop-shadow(0 1px 0 #000) drop-shadow(0 -1px 0 #000);text-shadow:none}
+#fp-chat-messages .fp-msg.sarah a{color:#7a5c22!important;text-decoration:underline}
