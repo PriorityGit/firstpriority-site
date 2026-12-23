@@ -16,12 +16,12 @@
 
 .cs-badge {
   display: inline-flex; align-items: center; gap: .4rem; font-size: .84rem;
-  color: var(--accent2); background: rgba(0, 255, 157, .08); border: 1px solid rgba(0, 255, 157, .25);
+  color: var(--accent2); background: rgba(46,107,79, .08); border: 1px solid rgba(46,107,79, .25);
   border-radius: 999px; padding: .2rem .65rem;
   opacity: 0; transform: translateY(10px); transition: opacity .6s 1.4s, transform .6s 1.4s;
 }
 .cs-go .cs-badge { opacity: 1; transform: none; }
-.cs-badge.cyan { color: var(--accent); background: rgba(0, 212, 255, .08); border-color: rgba(0, 212, 255, .25); }
+.cs-badge.cyan { color: var(--accent); background: rgba(168,134,74, .08); border-color: rgba(168,134,74, .25); }
 .cs-up { display: inline-block; animation: cs-rise 1.8s ease-in-out infinite; }
 @keyframes cs-rise {
   0%, 100% { transform: translateY(3px); opacity: .45; }
@@ -33,13 +33,13 @@
 .cs-base { stroke: var(--muted); stroke-width: 1; }
 .cs-axis { fill: var(--muted); font-size: 13px; font-family: 'DM Mono', monospace; }
 .cs-zone-before { fill: rgba(74, 97, 120, .07); }
-.cs-zone-after  { fill: rgba(0, 212, 255, .045); }
+.cs-zone-after  { fill: rgba(168,134,74, .045); }
 .cs-zone-label { fill: var(--muted); font-size: 12px; letter-spacing: .14em; font-family: 'DM Mono', monospace; }
 .cs-zone-label.after { fill: var(--accent); }
-.cs-start-line { stroke: #a78bfa; stroke-width: 2; stroke-dasharray: 100; stroke-dashoffset: 100; transition: stroke-dashoffset .7s ease-out; }
-.cs-start-dot { fill: #a78bfa; opacity: 0; transition: opacity .3s .6s; }
+.cs-start-line { stroke: #2b3a5c; stroke-width: 2; stroke-dasharray: 100; stroke-dashoffset: 100; transition: stroke-dashoffset .7s ease-out; }
+.cs-start-dot { fill: #2b3a5c; opacity: 0; transition: opacity .3s .6s; }
 .cs-start-label {
-  fill: #a78bfa; font-size: 13px; font-weight: 700; font-family: 'DM Mono', monospace;
+  fill: #2b3a5c; font-size: 13px; font-weight: 700; font-family: 'DM Mono', monospace;
   opacity: 0; transition: opacity .4s .7s;
 }
 .cs-go .cs-start-line { stroke-dashoffset: 0; }
@@ -81,4 +81,4 @@
   background: #7c3aed; color: #fff; font-size: .82rem; font-weight: 600; text-decoration: none;
   white-space: nowrap; transition: background .2s, box-shadow .2s;
 }
-.cs-fp-btn:hover, .cs-fp-btn:focus-visible { background: #8b5cf6; box-shadow: 0 0 0 3px rgba(167, 139, 250, .35); outline: none; }
+.cs-fp-btn:hover, .cs-fp-btn:focus-visible { background: #8b5cf6; box-shadow: 0 0 0 3px rgba(43,58,92, .35); outline: none; }

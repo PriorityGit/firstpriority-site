@@ -1,16 +1,16 @@
-/* "Why it matters" missed-call section. Chart colors validated on --surface (#0d1117).
+/* "Why it matters" missed-call section. Chart colors validated on --surface (#fffdf9).
    Fonts follow the live site: Palatino for headings/numbers/prose, DM Mono (body) for labels. */
 #why-it-matters {
   --mc-answered: #3a4d61;   /* recessive: the part that already works */
   --mc-voicemail: #9070ee;
   --mc-missed: #0aa5c8;
-  --mc-sarah: #00d4ff;
+  --mc-sarah: #a8864a;
 }
 .mc-wrap { display: grid; gap: .875rem; margin: 1.25rem auto 0; max-width: 760px; }
 @media (min-width: 760px) { .mc-wrap { grid-template-columns: 1fr 1fr; } }
 
 .mc-panel {
-  background: rgba(13, 17, 23, 0.4); border: 1px solid var(--border); border-radius: 12px;
+  background: rgba(255,253,249, 0.4); border: 1px solid var(--border); border-radius: 12px;
   padding: 1.1rem 1.25rem; position: relative; overflow: hidden; min-width: 0;
 }
 .mc-kicker { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
@@ -64,7 +64,7 @@
 .mc-cell[data-k="answered"].on  { background: var(--mc-answered); }
 .mc-cell[data-k="voicemail"].on { background: var(--mc-voicemail); }
 .mc-cell[data-k="missed"].on    { background: var(--mc-missed); }
-.mc-cell[data-k="sarah"].on     { background: var(--mc-sarah); box-shadow: 0 0 10px rgba(0,212,255,.45); }
+.mc-cell[data-k="sarah"].on     { background: var(--mc-sarah); box-shadow: 0 0 10px rgba(168,134,74,.45); }
 .mc-cell:hover { transform: scale(1.18); }
 .mc-cell[data-k="missed"].on { animation: mc-ring 1.6s ease-in-out infinite; }
 .mc-cell[data-k="sarah"].on  { animation: mc-pop .5s cubic-bezier(.3,1.6,.5,1); }
@@ -80,7 +80,7 @@
 /* Bridge to consulting: the graph is one example, not the whole offer */
 .mc-bridge {
   margin: 1.25rem auto 0; max-width: 760px; padding: 1rem 1.25rem;
-  border: 1px solid var(--border); border-radius: 12px; background: rgba(13, 17, 23, 0.4);
+  border: 1px solid var(--border); border-radius: 12px; background: rgba(255,253,249, 0.4);
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .9rem 1.25rem;
 }
 .mc-bridge-text {

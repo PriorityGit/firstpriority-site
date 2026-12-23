@@ -8,8 +8,8 @@
 
   var MONTHS = ['Jun', 'Jul', 'Aug', 'Sep', 'Oct'];
   var SERIES = [
-    { label: 'Profile interactions', color: '#00d4ff', vals: [24, 21, 98, 129, 136], area: true, delay: 0 },
-    { label: 'Direction requests',   color: '#00ff9d', vals: [0, 0, 73, 61, 73],     delay: 350 }
+    { label: 'Profile interactions', color: '#a8864a', vals: [24, 21, 98, 129, 136], area: true, delay: 0 },
+    { label: 'Direction requests',   color: '#2e6b4f', vals: [0, 0, 73, 61, 73],     delay: 350 }
   ];
   var MAX = 160, TICKS = [40, 80, 120, 160], START = 1; // index into MONTHS
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -51,8 +51,8 @@
 
     var defs = el('defs', {});
     var g = el('linearGradient', { id: 'csArea', x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
-    el('stop', { offset: 0, 'stop-color': '#00d4ff', 'stop-opacity': 0.35 }, g);
-    el('stop', { offset: 1, 'stop-color': '#00d4ff', 'stop-opacity': 0 }, g);
+    el('stop', { offset: 0, 'stop-color': '#a8864a', 'stop-opacity': 0.35 }, g);
+    el('stop', { offset: 1, 'stop-color': '#a8864a', 'stop-opacity': 0 }, g);
 
     var split = x(START);  // FirstPriority started with the client in July 2026
     el('rect', { x: L, y: T, width: split - L, height: H - T - B, class: 'cs-zone-before' });

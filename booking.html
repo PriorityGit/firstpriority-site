@@ -6,27 +6,26 @@
     <title>Book a Consultation | FirstPriority.AI</title>
 <meta name="description" content="Book a free 15-minute strategy call with FirstPriority.AI: technical consulting, custom software and SEO for Salinas and Monterey County businesses.">
 <link rel="canonical" href="https://firstpriority.ai/booking.html">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
             --bg: #080c10;
-            --surface: #0d1117;
-            --surface2: #131920;
-            --border: #1e2d3d;
-            --accent: #00d4ff;
-            --accent2: #00ff9d;
-            --accent3: #a78bfa;
-            --text: #e2e8f0;
-            --muted: #d3dce6;
+            --surface: #fffdf9;
+            --surface2: #f3ede1;
+            --border: #e0d5c0;
+            --accent: #a8864a;
+            --accent2: #2e6b4f;
+            --accent3: #2b3a5c;
+            --text: #17171a;
+            --muted: #57514a;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif; background: var(--bg); color: var(--text); min-height: 100vh; overflow-x: hidden; }
-        body::before { content: ''; position: fixed; inset: 0; background-image: linear-gradient(rgba(0,212,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,0.03) 1px,transparent 1px); background-size: 40px 40px; pointer-events: none; z-index: 0; }
-        body::after { content: ''; position: fixed; top: -200px; right: -200px; width: 600px; height: 600px; background: radial-gradient(circle,rgba(0,212,255,0.06) 0%,transparent 70%); pointer-events: none; z-index: 0; }
-        header { position: fixed; top: 0; left: 0; right: 0; z-index: 50; padding: 1.25rem 2rem; border-bottom: 1px solid var(--border); background: rgba(8,12,16,0.85); backdrop-filter: blur(24px); }
+        body::before { content: ''; position: fixed; inset: 0; background-image: linear-gradient(rgba(168,134,74,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(168,134,74,0.03) 1px,transparent 1px); background-size: 40px 40px; pointer-events: none; z-index: 0; }
+        body::after { content: ''; position: fixed; top: -200px; right: -200px; width: 600px; height: 600px; background: radial-gradient(circle,rgba(168,134,74,0.06) 0%,transparent 70%); pointer-events: none; z-index: 0; }
+        header { position: fixed; top: 0; left: 0; right: 0; z-index: 50; padding: 1.25rem 2rem; border-bottom: 1px solid var(--border); background: rgba(18,26,43,0.85); backdrop-filter: blur(24px); }
         .header-container { max-width: 80rem; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
         .logo-wrap { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-        .logo-mark { width: 36px; height: 36px; background: linear-gradient(135deg,var(--accent),var(--accent3)); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 18px; box-shadow: 0 0 20px rgba(0,212,255,0.3); }
+        .logo-mark { width: 36px; height: 36px; background: linear-gradient(135deg,var(--accent),var(--accent3)); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 18px; box-shadow: 0 0 20px rgba(168,134,74,0.3); }
         .logo { font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif; font-size: 1.1rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text); }
         .logo span { color: var(--accent); }
         .logo-img { height: 36px; width: auto; display: block; }
@@ -43,7 +42,7 @@
             display: inline-block; padding-bottom: 0.1em;
             background-image:
                 linear-gradient(105deg, transparent 40%, rgba(235,252,255,0.95) 50%, transparent 60%),
-                linear-gradient(180deg, #b8f3ff 0%, #00d4ff 45%, #0067b8 100%);
+                linear-gradient(180deg, #b8f3ff 0%, #a8864a 45%, #0067b8 100%);
             background-size: 250% 100%, 100% 100%; background-repeat: no-repeat;
             -webkit-background-clip: text; background-clip: text;
             -webkit-text-fill-color: transparent; color: transparent;
@@ -67,7 +66,7 @@
         .info-card-title { font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif; font-size: 1rem; font-weight: 700; margin-bottom: 1rem; color: var(--text); }
         .info-item { display: flex; align-items: flex-start; gap: 0.75rem; margin-bottom: 0.75rem; font-size: 0.9rem; color: var(--muted); line-height: 1.6; }
         .info-item-icon { color: var(--accent); flex-shrink: 0; margin-top: 1px; }
-        .service-tag { display: inline-block; padding: 4px 10px; background: rgba(0,212,255,0.08); border: 1px solid rgba(0,212,255,0.2); border-radius: 4px; font-size: 0.8rem; color: var(--accent); letter-spacing: 0.05em; margin: 3px 3px 3px 0; }
+        .service-tag { display: inline-block; padding: 4px 10px; background: rgba(168,134,74,0.08); border: 1px solid rgba(168,134,74,0.2); border-radius: 4px; font-size: 0.8rem; color: var(--accent); letter-spacing: 0.05em; margin: 3px 3px 3px 0; }
         .form-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; position: relative; overflow: hidden; }
         .form-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg,transparent,var(--accent),var(--accent3),transparent); }
         .form-group { margin-bottom: 1.25rem; }
@@ -75,48 +74,47 @@
         @media (max-width: 500px) { .form-row { grid-template-columns: 1fr; } }
         label { display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 0.5rem; }
         input, select, textarea { width: 100%; background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 0.7rem 1rem; color: var(--text); font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif; font-size: 0.95rem; transition: border-color 0.3s,box-shadow 0.3s; outline: none; appearance: none; }
-        input:focus, select:focus, textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(0,212,255,0.1); }
+        input:focus, select:focus, textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(168,134,74,0.1); }
         input::placeholder, textarea::placeholder { color: var(--muted); opacity: 0.6; }
         select option { background: var(--surface2); color: var(--text); }
         textarea { resize: vertical; min-height: 100px; }
         .slots-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 0.5rem; }
         .slot { padding: 0.5rem; background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; font-size: 0.85rem; color: var(--muted); cursor: pointer; text-align: center; transition: all 0.2s; font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif; }
         .slot:hover { border-color: var(--accent); color: var(--accent); }
-        .slot.selected { background: rgba(0,212,255,0.1); border-color: var(--accent); color: var(--accent); }
+        .slot.selected { background: rgba(168,134,74,0.1); border-color: var(--accent); color: var(--accent); }
         .slot.unavailable { opacity: 0.3; cursor: not-allowed; pointer-events: none; }
-        .btn-submit { width: 100%; padding: 0.9rem; background: var(--accent); color: #080c10; font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif; font-weight: 500; font-size: 0.95rem; letter-spacing: 0.08em; text-transform: uppercase; border: none; border-radius: 8px; cursor: pointer; transition: all 0.3s; box-shadow: 0 0 20px rgba(0,212,255,0.3); margin-top: 1.5rem; }
-        .btn-submit:hover { box-shadow: 0 0 40px rgba(0,212,255,0.5); transform: translateY(-1px); }
+        .btn-submit { width: 100%; padding: 0.9rem; background: var(--accent); color: #080c10; font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif; font-weight: 500; font-size: 0.95rem; letter-spacing: 0.08em; text-transform: uppercase; border: none; border-radius: 8px; cursor: pointer; transition: all 0.3s; box-shadow: 0 0 20px rgba(168,134,74,0.3); margin-top: 1.5rem; }
+        .btn-submit:hover { box-shadow: 0 0 40px rgba(168,134,74,0.5); transform: translateY(-1px); }
         .success-screen { display: none; text-align: center; padding: 3rem 2rem; }
-        .success-icon { width: 64px; height: 64px; background: rgba(0,255,157,0.1); border: 1px solid rgba(0,255,157,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 1.5rem; }
+        .success-icon { width: 64px; height: 64px; background: rgba(46,107,79,0.1); border: 1px solid rgba(46,107,79,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 1.5rem; }
         .success-title { font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif; font-size: 1.5rem; font-weight: 800; margin-bottom: 0.75rem; color: var(--accent2); }
         .success-detail { color: var(--muted); font-size: 0.95rem; line-height: 1.8; }
         .divider { border: none; border-top: 1px solid var(--border); margin: 1.25rem 0; }
         .form-title { font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif; font-size: 1rem; font-weight: 700; margin-bottom: 1.25rem; color: var(--text); }
         .required { color: var(--accent); }
     </style>
-<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"><link rel="icon" type="image/x-icon" href="favicon.ico"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"></head>
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"><link rel="icon" type="image/x-icon" href="favicon.ico"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"><link rel="stylesheet" href="carmel.css">
+</head>
 <body>
 <canvas id="fp-particles" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;"></canvas>
 
     <header>
         <div class="header-container">
-            <a class="logo-wrap" href="index.html">
-                <img class="logo-img" src="logo.png" alt="FirstPriority.ai" width="205" height="36">
-            </a>
+            <a class="fp-brand" href="index.html" aria-label="FirstPriority.Ai home"><img src="logo.png" alt="" width="205" height="36"><span aria-hidden="true">.Ai</span></a>
             <a class="back-link" href="index.html">← Back to site</a>
         </div>
     </header>
     <main>
         <div class="page-header">
-            <p class="page-label">Free 15-min consultation</p>
+            <p class="page-label">Complimentary 15-minute consultation</p>
             <h1 class="page-title">Book a <span class="gradient-text">Strategy Call</span></h1>
-            <p class="page-subtitle">Tell us about your business and we'll show you exactly where AI can drive results.</p>
+            <p class="page-subtitle">Tell us a little about your business, and we will show you where thoughtful technology can help.</p>
         </div>
         <div class="booking-layout">
             <div class="info-panel">
                 <div class="info-card">
                     <div class="info-card-title">What to expect</div>
-                    <div class="info-item"><span class="info-item-icon">▸</span><span>15-minute focused strategy call — no fluff, no pitch decks</span></div>
+                    <div class="info-item"><span class="info-item-icon">▸</span><span>A focused, unhurried 15-minute conversation, with no pitch decks</span></div>
                     <div class="info-item"><span class="info-item-icon">▸</span><span>We'll identify 2-3 specific AI opportunities for your business</span></div>
                     <div class="info-item"><span class="info-item-icon">▸</span><span>You'll leave with a clear next step, whether or not we work together</span></div>
                 </div>
@@ -252,7 +250,7 @@
           const d2 = dx*dx + dy*dy;
           if(d2 < 8100){
             const o = 0.06 * (1 - Math.sqrt(d2)/90);
-            ctx.strokeStyle = 'rgba(0,212,255,' + o + ')';
+            ctx.strokeStyle = 'rgba(168,134,74,' + o + ')';
             ctx.lineWidth = 0.5;
             ctx.beginPath();
             ctx.moveTo(pixels[i].x, pixels[i].y);

@@ -22,18 +22,17 @@
     <meta name="twitter:title" content="Tech Consulting, Custom Software &amp; SEO | Monterey County | FirstPriority.AI">
     <meta name="twitter:description" content="Technical consulting, custom software tailored to any business, and SEO that gets you found on Google and in AI answers. Serving Salinas and all of Monterey County.">
     <meta name="twitter:image" content="https://firstpriority.ai/images/og-image.png">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
             --bg: #080c10;
-            --surface: #0d1117;
-            --surface2: #131920;
-            --border: #1e2d3d;
-            --accent: #00d4ff;
-            --accent2: #00ff9d;
-            --accent3: #a78bfa;
-            --text: #e2e8f0;
-            --muted: #d3dce6;
+            --surface: #fffdf9;
+            --surface2: #f3ede1;
+            --border: #e0d5c0;
+            --accent: #a8864a;
+            --accent2: #2e6b4f;
+            --accent3: #2b3a5c;
+            --text: #17171a;
+            --muted: #57514a;
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -52,8 +51,8 @@
             position: fixed;
             inset: 0;
             background-image:
-                linear-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(0, 212, 255, 0.03) 1px, transparent 1px);
+                linear-gradient(rgba(168,134,74, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(168,134,74, 0.03) 1px, transparent 1px);
             background-size: 40px 40px;
             pointer-events: none;
             z-index: 0;
@@ -67,7 +66,7 @@
             right: -200px;
             width: 600px;
             height: 600px;
-            background: radial-gradient(circle, rgba(0, 212, 255, 0.06) 0%, transparent 70%);
+            background: radial-gradient(circle, rgba(168,134,74, 0.06) 0%, transparent 70%);
             pointer-events: none;
             z-index: 0;
         }
@@ -81,7 +80,7 @@
             z-index: 50;
             padding: 1.25rem 2rem;
             border-bottom: 1px solid var(--border);
-            background: rgba(8, 12, 16, 0.85);
+            background: rgba(18,26,43, 0.85);
             backdrop-filter: blur(24px);
         }
 
@@ -108,7 +107,7 @@
             align-items: center;
             justify-content: center;
             font-size: 18px;
-            box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+            box-shadow: 0 0 20px rgba(168,134,74, 0.3);
         }
 
         .logo {
@@ -122,7 +121,7 @@
         .logo span { color: var(--accent); }
 
         .logo-img { height: 36px; width: auto; display: block; }
-        .logo-tld { margin-left: -14px; color: #00d4ff; font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif; font-size: 30px; line-height: 36px; font-weight: 400; letter-spacing: -0.06em; }
+        .logo-tld { margin-left: -14px; color: #a8864a; font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif; font-size: 30px; line-height: 36px; font-weight: 400; letter-spacing: -0.06em; }
         @media (max-width: 600px) { .logo-img { height: 28px; } .logo-tld { font-size: 23px; line-height: 28px; margin-left: -13px; } }
 
         nav {
@@ -149,7 +148,7 @@
         nav a:nth-child(5) { animation-delay: 7.2s; }
         @keyframes navGlow {
             0%, 22%, 100% { color: var(--muted); text-shadow: none; }
-            10% { color: #fff; text-shadow: 0 0 8px rgba(255,255,255,0.75), 0 0 18px rgba(0,212,255,0.35); }
+            10% { color: #fff; text-shadow: 0 0 8px rgba(255,255,255,0.75), 0 0 18px rgba(168,134,74,0.35); }
         }
         @media (prefers-reduced-motion: reduce) { nav a { animation: none; } }
 
@@ -168,11 +167,11 @@
             border: none;
             cursor: pointer;
             transition: all 0.3s;
-            box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+            box-shadow: 0 0 20px rgba(168,134,74, 0.3);
         }
 
         .btn-primary:hover {
-            box-shadow: 0 0 40px rgba(0, 212, 255, 0.5);
+            box-shadow: 0 0 40px rgba(168,134,74, 0.5);
             transform: translateY(-1px);
         }
 
@@ -182,8 +181,8 @@
             align-items: center;
             gap: 8px;
             padding: 6px 14px;
-            background: rgba(0, 255, 157, 0.08);
-            border: 1px solid rgba(0, 255, 157, 0.2);
+            background: rgba(46,107,79, 0.08);
+            border: 1px solid rgba(46,107,79, 0.2);
             border-radius: 100px;
             font-size: 0.8rem;
             color: var(--accent2);
@@ -282,7 +281,7 @@
         @media (min-width: 768px) { .hero-title .shine-white, .hero-title .shine-blue { white-space: nowrap; } }
         .hero-title::before {
             content: ''; position: absolute; inset: -10% -5%; z-index: -1; pointer-events: none;
-            background: radial-gradient(55% 60% at 40% 60%, rgba(0, 212, 255, 0.28), transparent 72%);
+            background: radial-gradient(55% 60% at 40% 60%, rgba(168,134,74, 0.28), transparent 72%);
             filter: blur(28px);
         }
         .shine-white, .shine-blue, .gradient-text {
@@ -305,7 +304,7 @@
         .shine-blue, .gradient-text {
             background-image:
                 linear-gradient(105deg, transparent 40%, rgba(235,252,255,0.95) 50%, transparent 60%),
-                linear-gradient(180deg, #b8f3ff 0%, #00d4ff 45%, #0067b8 100%);
+                linear-gradient(180deg, #b8f3ff 0%, #a8864a 45%, #0067b8 100%);
             animation-delay: 0.35s;
         }
         @keyframes hero-shine {
@@ -339,14 +338,14 @@
         .sarah-strip {
             display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center;
             margin-top: 1.5rem; padding: 0.55rem 1.1rem;
-            background: rgba(6, 12, 14, 0.92); border: 1px solid rgba(0, 255, 157, 0.3); border-radius: 100px;
+            background: rgba(6, 12, 14, 0.92); border: 1px solid rgba(46,107,79, 0.3); border-radius: 100px;
             -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
-            box-shadow: inset 0 0 0 100px rgba(0, 255, 157, 0.04);
+            box-shadow: inset 0 0 0 100px rgba(46,107,79, 0.04);
             color: var(--text); font-size: 0.95rem; text-decoration: none;
             transition: border-color 0.3s, background 0.3s, box-shadow 0.3s;
         }
         .sarah-strip strong { color: var(--accent2); font-weight: 600; white-space: nowrap; }
-        .sarah-strip:hover { border-color: rgba(0, 255, 157, 0.55); box-shadow: inset 0 0 0 100px rgba(0, 255, 157, 0.08), 0 0 18px rgba(0, 255, 157, 0.15); }
+        .sarah-strip:hover { border-color: rgba(46,107,79, 0.55); box-shadow: inset 0 0 0 100px rgba(46,107,79, 0.08), 0 0 18px rgba(46,107,79, 0.15); }
 
         .hero-buttons {
             display: flex;
@@ -425,7 +424,7 @@
 
         /* Cards */
         .card {
-            background: rgba(13, 17, 23, 0.4);
+            background: rgba(255,253,249, 0.4);
             border: 1px solid var(--border);
             border-radius: 12px;
             padding: 2rem;
@@ -459,9 +458,9 @@
         }
 
         .card:hover {
-            border-color: rgba(0, 212, 255, 0.3);
+            border-color: rgba(168,134,74, 0.3);
             transform: translateY(-4px);
-            box-shadow: 0 8px 30px rgba(0, 212, 255, 0.08);
+            box-shadow: 0 8px 30px rgba(168,134,74, 0.08);
         }
 
         .card:hover::before { opacity: 1; }
@@ -505,14 +504,14 @@
             text-align: center;
             margin: 0 auto 1.25rem;
             border-radius: 14px;
-            background: linear-gradient(135deg, rgba(0,212,255,0.10), rgba(167,139,250,0.07));
+            background: linear-gradient(135deg, rgba(168,134,74,0.10), rgba(43,58,92,0.07));
             border: 1px solid var(--border);
-            box-shadow: inset 0 0 22px rgba(0,212,255,0.05);
+            box-shadow: inset 0 0 22px rgba(168,134,74,0.05);
             transition: transform 0.35s cubic-bezier(.16,1,.3,1), border-color 0.3s, box-shadow 0.3s;
         }
         .card:hover .card-icon {
-            border-color: rgba(0,212,255,0.35);
-            box-shadow: inset 0 0 26px rgba(0,212,255,0.14), 0 0 20px rgba(0,212,255,0.12);
+            border-color: rgba(168,134,74,0.35);
+            box-shadow: inset 0 0 26px rgba(168,134,74,0.14), 0 0 20px rgba(168,134,74,0.12);
             transform: translateY(-3px) scale(1.04);
         }
 
@@ -524,8 +523,8 @@
             z-index: 0;
             pointer-events: none;
             background:
-                radial-gradient(circle at 30% 20%, rgba(0,212,255,0.05) 0%, transparent 40%),
-                radial-gradient(circle at 75% 70%, rgba(167,139,250,0.045) 0%, transparent 42%);
+                radial-gradient(circle at 30% 20%, rgba(168,134,74,0.05) 0%, transparent 40%),
+                radial-gradient(circle at 75% 70%, rgba(43,58,92,0.045) 0%, transparent 42%);
             animation: gridSweep 16s ease-in-out infinite alternate;
         }
         @keyframes gridSweep {
@@ -589,14 +588,14 @@
         .card:hover > .card-motion { opacity: 0.85; }
         .card-motion * { transform-box: fill-box; transform-origin: center; animation-play-state: paused !important; }
         .card.motion-on .card-motion * { animation-play-state: running !important; }
-        .card-motion .ln  { fill: none; stroke: rgba(0,212,255,0.28); stroke-width: 1.2; }
+        .card-motion .ln  { fill: none; stroke: rgba(168,134,74,0.28); stroke-width: 1.2; }
         .card-motion .flow { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 8 92; animation: cmFlow 2.4s linear infinite; }
         .card-motion .flow.alt { stroke: var(--accent3); }
         .card-motion .flow.grn { stroke: var(--accent2); }
-        .card-motion .node { fill: #0d1117; stroke: var(--accent); stroke-width: 1.5; }
+        .card-motion .node { fill: #fffdf9; stroke: var(--accent); stroke-width: 1.5; }
         .card-motion .blink { animation: cmBlink 3s ease-in-out infinite; }
         @keyframes cmFlow  { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
-        @keyframes cmBlink { 0%,100% { fill: #0d1117; filter: none; } 15%,35% { fill: var(--accent); filter: drop-shadow(0 0 4px var(--accent)); } }
+        @keyframes cmBlink { 0%,100% { fill: #fffdf9; filter: none; } 15%,35% { fill: var(--accent); filter: drop-shadow(0 0 4px var(--accent)); } }
         /* Strategy: roadmap draws itself, milestones light up, target pulses */
         .cm-route { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 100; animation: cmRoute 6s cubic-bezier(.6,0,.4,1) infinite; }
         @keyframes cmRoute { 0% { stroke-dashoffset: 100; opacity: 1; } 50%,80% { stroke-dashoffset: 0; opacity: 1; } 95%,100% { stroke-dashoffset: 0; opacity: 0; } }
@@ -608,14 +607,14 @@
         .cm-hub { fill: var(--accent3); animation: cmHub 2.4s ease-in-out infinite; }
         @keyframes cmHub { 0%,100% { transform: scale(1); filter: drop-shadow(0 0 2px var(--accent3)); } 50% { transform: scale(1.18); filter: drop-shadow(0 0 9px var(--accent3)); } }
         /* Custom solutions: meshing gears + live circuit traces */
-        .cm-gear { fill: rgba(0,212,255,0.08); stroke: var(--accent); stroke-width: 1.5; }
+        .cm-gear { fill: rgba(168,134,74,0.08); stroke: var(--accent); stroke-width: 1.5; }
         .cm-gear.cw  { animation: cmSpin 10s linear infinite; }
         .cm-gear.ccw { stroke: var(--accent3); animation: cmSpin 8s linear infinite reverse; }
         @keyframes cmSpin { to { transform: rotate(360deg); } }
         /* Training: activation wave moves through a neural network, layer by layer */
         /* SEO: highlighted result climbs the rankings while a magnifier scans */
-        .cm-row { fill: rgba(0,212,255,0.05); stroke: rgba(0,212,255,0.35); stroke-width: 1.2; }
-        .cm-climb { fill: rgba(0,255,157,0.2); stroke: var(--accent2); stroke-width: 1.5; filter: drop-shadow(0 0 4px rgba(0,255,157,0.5)); animation: cmClimb 6s cubic-bezier(.6,0,.4,1) infinite; }
+        .cm-row { fill: rgba(168,134,74,0.05); stroke: rgba(168,134,74,0.35); stroke-width: 1.2; }
+        .cm-climb { fill: rgba(46,107,79,0.2); stroke: var(--accent2); stroke-width: 1.5; filter: drop-shadow(0 0 4px rgba(46,107,79,0.5)); animation: cmClimb 6s cubic-bezier(.6,0,.4,1) infinite; }
         @keyframes cmClimb { 0% { transform: translateY(0); opacity: 0; } 5%,12% { transform: translateY(0); opacity: 1; } 27%,35% { transform: translateY(-30px); } 50%,58% { transform: translateY(-60px); } 73%,90% { transform: translateY(-90px); opacity: 1; } 100% { transform: translateY(-90px); opacity: 0; } }
         .cm-mag { fill: none; stroke: var(--accent3); stroke-width: 2.5; stroke-linecap: round; animation: cmMag 4s ease-in-out infinite; }
         @keyframes cmMag { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-8px,46px); } }
@@ -628,17 +627,17 @@
         .cm-rock { fill: none; stroke: var(--accent2); stroke-width: 1.6; stroke-dasharray: 5 4; animation: cmRock 5s ease-in-out infinite; }
         @keyframes cmRock { 0%,100% { transform: rotate(-7deg); } 50% { transform: rotate(5deg); } }
         /* NLP: chat bubbles appear in turn, typing dots bounce */
-        .cm-bub { fill: rgba(0,212,255,0.07); stroke: var(--accent); stroke-width: 1.4; opacity: 0; animation: cmPop 6s ease-out infinite; }
-        .cm-bub.alt { fill: rgba(167,139,250,0.08); stroke: var(--accent3); }
+        .cm-bub { fill: rgba(168,134,74,0.07); stroke: var(--accent); stroke-width: 1.4; opacity: 0; animation: cmPop 6s ease-out infinite; }
+        .cm-bub.alt { fill: rgba(43,58,92,0.08); stroke: var(--accent3); }
         @keyframes cmPop { 0% { opacity: 0; transform: scale(0.8); } 6% { opacity: 1; transform: scale(1); } 80% { opacity: 1; } 92%,100% { opacity: 0; } }
         .cm-dot { fill: var(--accent); animation: cmDot 1.2s ease-in-out infinite; }
         @keyframes cmDot { 0%,60%,100% { transform: translateY(0); } 30% { transform: translateY(-4px); } }
         /* Analytics: bars grow from the baseline */
-        .card-motion .cm-bar { fill: rgba(0,212,255,0.18); stroke: var(--accent); stroke-width: 1.2; transform-origin: 50% 100%; animation: cmBar 4s ease-in-out infinite; }
+        .card-motion .cm-bar { fill: rgba(168,134,74,0.18); stroke: var(--accent); stroke-width: 1.2; transform-origin: 50% 100%; animation: cmBar 4s ease-in-out infinite; }
         @keyframes cmBar { 0%,100% { transform: scaleY(0.2); } 40%,70% { transform: scaleY(1); } }
         /* Recommendation / tech consult: highlighted boxes */
-        .cm-item { fill: rgba(0,212,255,0.05); stroke: var(--accent3); stroke-width: 1.4; animation: cmItem 3s ease-in-out infinite; }
-        @keyframes cmItem { 0%,100% { fill: rgba(0,212,255,0.05); stroke: var(--accent3); } 20%,40% { fill: rgba(0,212,255,0.3); stroke: var(--accent); } }
+        .cm-item { fill: rgba(168,134,74,0.05); stroke: var(--accent3); stroke-width: 1.4; animation: cmItem 3s ease-in-out infinite; }
+        @keyframes cmItem { 0%,100% { fill: rgba(168,134,74,0.05); stroke: var(--accent3); } 20%,40% { fill: rgba(168,134,74,0.3); stroke: var(--accent); } }
         /* Website creation: a browser window draws itself, the page builds in, the cursor clicks the CTA.
            Behind it, two of our client sites (names blurred) crossfade. */
         /* The two sites trade places: one fades fully out while the other fades in, never stacked */
@@ -649,15 +648,15 @@
         .card-web > .card-photo.cp-b { animation: cpB 12s ease-in-out infinite; }
         @keyframes cpA { 0%,42% { opacity: var(--cp); } 50%,92% { opacity: 0; } 100% { opacity: var(--cp); } }
         @keyframes cpB { 0%,42% { opacity: 0; } 50%,92% { opacity: var(--cp); } 100% { opacity: 0; } }
-        .cm-win { fill: rgba(0,212,255,0.04); stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 100; animation: cmWin 6s ease-in-out infinite; }
+        .cm-win { fill: rgba(168,134,74,0.04); stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 100; animation: cmWin 6s ease-in-out infinite; }
         @keyframes cmWin { 0% { stroke-dashoffset: 100; opacity: 1; } 15%,88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-        .cm-build { fill: rgba(167,139,250,0.12); stroke: var(--accent3); stroke-width: 1.2; opacity: 0; animation: cmBuild 6s ease-out infinite; }
+        .cm-build { fill: rgba(43,58,92,0.12); stroke: var(--accent3); stroke-width: 1.2; opacity: 0; animation: cmBuild 6s ease-out infinite; }
         @keyframes cmBuild { 0% { opacity: 0; transform: translateY(6px); } 8%,78% { opacity: 1; transform: translateY(0); } 90%,100% { opacity: 0; transform: translateY(0); } }
-        .cm-type { fill: rgba(0,212,255,0.45); transform-origin: 0 50% !important; animation: cmType 6s ease-out infinite; }
+        .cm-type { fill: rgba(168,134,74,0.45); transform-origin: 0 50% !important; animation: cmType 6s ease-out infinite; }
         @keyframes cmType { 0% { transform: scaleX(0); opacity: 1; } 10%,78% { transform: scaleX(1); opacity: 1; } 90%,100% { transform: scaleX(1); opacity: 0; } }
-        .cm-btn { fill: rgba(0,255,157,0.15); stroke: var(--accent2); stroke-width: 1.4; animation: cmBtn 6s ease-out infinite; }
-        @keyframes cmBtn { 0%,30% { opacity: 0; } 36%,58% { opacity: 1; fill: rgba(0,255,157,0.15); filter: none; } 62%,82% { opacity: 1; fill: rgba(0,255,157,0.55); filter: drop-shadow(0 0 5px var(--accent2)); } 95%,100% { opacity: 0; } }
-        .cm-cur { fill: #fff; stroke: #0d1117; stroke-width: 1; transform-origin: 0 0 !important; animation: cmCur 6s ease-in-out infinite; }
+        .cm-btn { fill: rgba(46,107,79,0.15); stroke: var(--accent2); stroke-width: 1.4; animation: cmBtn 6s ease-out infinite; }
+        @keyframes cmBtn { 0%,30% { opacity: 0; } 36%,58% { opacity: 1; fill: rgba(46,107,79,0.15); filter: none; } 62%,82% { opacity: 1; fill: rgba(46,107,79,0.55); filter: drop-shadow(0 0 5px var(--accent2)); } 95%,100% { opacity: 0; } }
+        .cm-cur { fill: #fff; stroke: #fffdf9; stroke-width: 1; transform-origin: 0 0 !important; animation: cmCur 6s ease-in-out infinite; }
         @keyframes cmCur { 0%,36% { opacity: 0; transform: translate(80px,8px); } 42% { opacity: 1; transform: translate(80px,8px); } 58% { transform: translate(0,0) scale(1); } 61% { transform: translate(0,0) scale(0.85); } 64%,85% { opacity: 1; transform: translate(0,0) scale(1); } 95%,100% { opacity: 0; transform: translate(0,0); } }
         .cm-click { fill: none; stroke: var(--accent2); stroke-width: 1.5; opacity: 0; animation: cmClick 6s ease-out infinite; }
         @keyframes cmClick { 0%,60% { opacity: 0; transform: scale(0.5); } 62% { opacity: 0.9; transform: scale(0.6); } 78%,100% { opacity: 0; transform: scale(2.2); } }
@@ -849,9 +848,9 @@
 
         
 @media (max-width: 767px) {
-.hamburger span { display: block; width: 22px; height: 2px; background: #e2e8f0; border-radius: 2px; }
-.mobile-menu { display: none; position: fixed; top: 61px; left: 0; right: 0; background: rgba(8,12,16,0.97); backdrop-filter: blur(24px); border-bottom: 1px solid #1e2d3d; padding: 1.5rem; z-index: 49; flex-direction: column; gap: 1.25rem; }
-.mobile-menu a { color: #d3dce6; text-decoration: none; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.5rem 0; border-bottom: 1px solid #1e2d3d; }
+.hamburger span { display: block; width: 22px; height: 2px; background: #17171a; border-radius: 2px; }
+.mobile-menu { display: none; position: fixed; top: 61px; left: 0; right: 0; background: rgba(18,26,43,0.97); backdrop-filter: blur(24px); border-bottom: 1px solid #e0d5c0; padding: 1.5rem; z-index: 49; flex-direction: column; gap: 1.25rem; }
+.mobile-menu a { color: #57514a; text-decoration: none; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.5rem 0; border-bottom: 1px solid #e0d5c0; }
 .mobile-menu button { width: 100%; text-align: center; margin-top: 0.5rem; padding: 0.75rem; }
 }
 
@@ -859,10 +858,10 @@
     header { padding: 0.875rem 1rem !important; }
     nav { display: none !important; }
     .hamburger { display: flex !important; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: none; }
-    .hamburger span { display: block; width: 22px; height: 2px; background: #e2e8f0; border-radius: 2px; }
-    .mobile-menu { display: none; position: fixed; top: 61px; left: 0; right: 0; background: rgba(8,12,16,0.97); backdrop-filter: blur(24px); border-bottom: 1px solid #1e2d3d; padding: 1.5rem; z-index: 49; flex-direction: column; gap: 1.25rem; }
+    .hamburger span { display: block; width: 22px; height: 2px; background: #17171a; border-radius: 2px; }
+    .mobile-menu { display: none; position: fixed; top: 61px; left: 0; right: 0; background: rgba(18,26,43,0.97); backdrop-filter: blur(24px); border-bottom: 1px solid #e0d5c0; padding: 1.5rem; z-index: 49; flex-direction: column; gap: 1.25rem; }
     .mobile-menu.open { display: flex !important; }
-    .mobile-menu a { color: #d3dce6; text-decoration: none; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.5rem 0; border-bottom: 1px solid #1e2d3d; }
+    .mobile-menu a { color: #57514a; text-decoration: none; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.5rem 0; border-bottom: 1px solid #e0d5c0; }
     .mobile-menu button { width: 100%; text-align: center; margin-top: 0.5rem; padding: 0.75rem; }
 }
 @media (min-width: 768px) { .hamburger { display: none !important; } }
@@ -879,11 +878,11 @@
     .mobile-menu { display: none !important; }
 }
 .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: none; margin-left: auto; }
-.hamburger span { display: block; width: 22px; height: 2px; background: #e2e8f0; border-radius: 2px; }
-.mobile-menu { display: none; position: fixed; top: 58px; left: 0; right: 0; background: rgba(8,12,16,0.98); backdrop-filter: blur(24px); border-bottom: 1px solid #1e2d3d; padding: 1.5rem; z-index: 49; flex-direction: column; gap: 0; }
+.hamburger span { display: block; width: 22px; height: 2px; background: #17171a; border-radius: 2px; }
+.mobile-menu { display: none; position: fixed; top: 58px; left: 0; right: 0; background: rgba(18,26,43,0.98); backdrop-filter: blur(24px); border-bottom: 1px solid #e0d5c0; padding: 1.5rem; z-index: 49; flex-direction: column; gap: 0; }
 .mobile-menu.open { display: flex !important; }
-.mobile-menu a { color: #d3dce6; text-decoration: none; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; padding: 1rem 0; border-bottom: 1px solid #1e2d3d; display: block; }
-.mobile-menu .btn-mobile-book { width: 100%; text-align: center; margin-top: 1rem; padding: 0.875rem; background: #00d4ff; color: #080c10; border: none; border-radius: 6px; font-size: 0.95rem; font-weight: 500; letter-spacing: 0.05em; cursor: pointer; }
+.mobile-menu a { color: #57514a; text-decoration: none; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; padding: 1rem 0; border-bottom: 1px solid #e0d5c0; display: block; }
+.mobile-menu .btn-mobile-book { width: 100%; text-align: center; margin-top: 1rem; padding: 0.875rem; background: #a8864a; color: #080c10; border: none; border-radius: 6px; font-size: 0.95rem; font-weight: 500; letter-spacing: 0.05em; cursor: pointer; }
 
 @media (max-width: 767px) {
     #fp-chat-window {
@@ -1175,18 +1174,17 @@
 </script>
 <link rel="stylesheet" href="missed-calls.css?v=20261109d">
 <link rel="stylesheet" href="case-study.css?v=20261125a">
+<link rel="stylesheet" href="carmel.css">
 </head>
 <body>
-<div class="grid-sweep"></div>
-<canvas id="fp-particles" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;"></canvas>
+<canvas id="fp-particles-off" hidden style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;"></canvas>
 
 
     <!-- Header -->
     <header>
         <div class="header-container">
             <div class="logo-wrap">
-                <img class="logo-img" src="logo.png" alt="" width="205" height="36"><span class="logo-tld" aria-hidden="true">.Ai</span>
-                <span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">FirstPriority.Ai</span>
+                <a class="fp-brand" href="index.html" aria-label="FirstPriority.Ai home"><img src="logo.png" alt="" width="205" height="36"><span aria-hidden="true">.Ai</span></a>
             </div>
             <nav>
                 <a href="#home">Home</a>
@@ -1227,15 +1225,15 @@
                 <span class="shine-white">Never Miss a Customer.</span><br>
                 <span class="shine-blue">Never Settle for Less.</span>
             </h1>
-            <p class="hero-tagline">// Built to a higher standard.</p>
+            <p class="hero-tagline">Built to a higher standard.</p>
             <p class="hero-description">
-                Technical consulting, custom software tailored to any business, custom websites, and SEO that gets you found. We design, build and integrate the systems you run on, then make sure customers can find you, so you can focus on running your business.
+                Technical consulting, custom software, custom websites and SEO, tailored to the way you do business. We design, build and look after the systems behind your work, and make sure the right customers find you, so you can give your attention to the people you serve.
             </p>
             <div class="hero-buttons">
-                <button class="btn-primary btn-lg" onclick="window.location.href='booking.html'">Get Started</button>
-                <button class="btn-secondary btn-lg" onclick="document.getElementById('consulting').scrollIntoView({behavior:'smooth'})">Learn More</button>
+                <button class="btn-primary btn-lg" onclick="window.location.href='booking.html'">Arrange a Consultation</button>
+                <button class="btn-secondary btn-lg" onclick="document.getElementById('consulting').scrollIntoView({behavior:'smooth'})">Explore Our Services</button>
             </div>
-            <a class="sarah-strip" href="tel:+18316619911"><span class="pulse"></span>Hear our AI in action: call Sarah, our AI receptionist <strong>(831) 661-9911</strong></a>
+            <a class="sarah-strip" href="tel:+18316619911"><span class="pulse"></span>Meet Sarah, our AI receptionist. Call her any time: <strong>(831) 661-9911</strong></a>
         </div>
     </section>
 
@@ -1248,8 +1246,8 @@
                 <p class="section-label">Core services</p>
                 <h2 class="section-title gradient-text" style="font-family:'Palatino Linotype','Book Antiqua',Palatino,'URW Palladio L',serif;">Consulting, Custom Software &amp; SEO</h2>
                 <p class="section-description">
-                    Senior technical guidance, software tailored to your business, and the SEO that brings customers to it.
-                    We help you decide what to build, build it, and make sure people find you.
+                    Senior guidance, software made to fit your business, and the SEO that brings customers to your door.
+                    We help you choose what to build, craft it with care, and make sure people find you.
                 </p>
             </div>
 
@@ -1259,7 +1257,7 @@
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M10 120 C50 120 50 80 90 80 S130 40 170 35"/><path class="cm-route" pathLength="100" d="M10 120 C50 120 50 80 90 80 S130 40 170 35"/><circle class="cm-ms" cx="10" cy="120" r="4"/><circle class="cm-ms" cx="50" cy="100" r="4" style="animation-delay:0.75s"/><circle class="cm-ms" cx="90" cy="80" r="4" style="animation-delay:1.5s"/><circle class="cm-ms" cx="130" cy="59.4" r="4" style="animation-delay:2.25s"/><circle class="cm-ring" cx="170" cy="35" r="8"/><circle class="cm-ring" cx="170" cy="35" r="8" style="animation-delay:1.2s"/><circle class="node" cx="170" cy="35" r="7"/><circle cx="170" cy="35" r="2.5" fill="var(--accent2)"/></svg>
                     <div class="card-icon"><img src="icons/icon_target_strategy.png" alt="Technical Consulting" width="40" height="40"></div>
                     <h3 class="card-title">Technical Consulting</h3>
-                    <p class="card-description">Senior technical guidance on your stack, architecture and integrations: what to build, what to buy, and how to wire it all together.</p>
+                    <p class="card-description">Senior guidance on your technology: what to build, what to buy, and how to bring it all together gracefully.</p>
                     <ul class="card-list">
                         <li>Technology stack &amp; architecture review</li>
                         <li>Build-vs-buy and vendor selection</li>
@@ -1274,7 +1272,7 @@
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M0 38 H38 L54 54 H70"/><path class="ln" d="M0 122 H46 L62 106 H72"/><path class="ln" d="M200 128 H186 V112"/><path class="ln" d="M140 0 V20 L150 30"/><path class="flow" pathLength="100" d="M0 38 H38 L54 54 H70"/><path class="flow grn" pathLength="100" d="M0 122 H46 L62 106 H72" style="animation-delay:0.8s"/><path class="flow alt" pathLength="100" d="M200 128 H186 V112" style="animation-delay:1.6s"/><path class="flow" pathLength="100" d="M140 0 V20 L150 30" style="animation-delay:1.2s"/><circle class="node" cx="70" cy="54" r="3"/><circle class="node" cx="72" cy="106" r="3"/><circle class="node" cx="186" cy="112" r="3"/><circle class="node" cx="150" cy="30" r="3"/><g transform="translate(140 72)"><path class="cm-gear cw" d="M24.0 0.0 L29.8 3.4 L28.5 9.3 L21.8 9.9 L19.4 14.1 L22.1 20.3 L17.6 24.3 L11.8 20.9 L7.4 22.8 L6.0 29.4 L0.0 30.0 L-2.7 23.8 L-7.4 22.8 L-12.4 27.3 L-17.6 24.3 L-16.2 17.7 L-19.4 14.1 L-26.1 14.8 L-28.5 9.3 L-23.5 4.8 L-24.0 0.0 L-29.8 -3.4 L-28.5 -9.3 L-21.8 -9.9 L-19.4 -14.1 L-22.1 -20.3 L-17.6 -24.3 L-11.8 -20.9 L-7.4 -22.8 L-6.0 -29.4 L-0.0 -30.0 L2.7 -23.8 L7.4 -22.8 L12.4 -27.3 L17.6 -24.3 L16.2 -17.7 L19.4 -14.1 L26.1 -14.8 L28.5 -9.3 L23.5 -4.8Z"/></g><circle class="node" cx="140" cy="72" r="7"/><g transform="translate(96 86)"><path class="cm-gear ccw" d="M15.0 0.0 L19.8 2.8 L18.5 7.7 L12.9 7.6 L10.6 10.6 L12.0 16.0 L7.7 18.5 L3.7 14.5 L0.0 15.0 L-2.8 19.8 L-7.7 18.5 L-7.6 12.9 L-10.6 10.6 L-16.0 12.0 L-18.5 7.7 L-14.5 3.7 L-15.0 0.0 L-19.8 -2.8 L-18.5 -7.7 L-12.9 -7.6 L-10.6 -10.6 L-12.0 -16.0 L-7.7 -18.5 L-3.7 -14.5 L-0.0 -15.0 L2.8 -19.8 L7.7 -18.5 L7.6 -12.9 L10.6 -10.6 L16.0 -12.0 L18.5 -7.7 L14.5 -3.7Z"/></g><circle class="node" cx="96" cy="86" r="5"/></svg>
                     <div class="card-icon"><img src="icons/icon_gear_custom.png" alt="Custom Software Development" width="40" height="40"></div>
                     <h3 class="card-title">Custom Software Development</h3>
-                    <p class="card-description">Custom software tailored to any business, designed around how you actually work, not the other way around.</p>
+                    <p class="card-description">Software made to measure for any business, shaped around how you work and never the other way around.</p>
                     <ul class="card-list">
                         <li>Web apps, client portals &amp; dashboards</li>
                         <li>Mobile-friendly apps for field teams</li>
@@ -1286,9 +1284,9 @@
                 <div class="card reveal" style="animation-delay:0.3s">
                     <div class="card-photo" style="background-image:url(images/cards/card-seo.webp)" aria-hidden="true"></div>
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><rect class="cm-row" x="40" y="14" width="110" height="20" rx="4"/><path class="ln" d="M50 21 H120 M50 27 H95"/><circle class="node" cx="24" cy="24" r="5"/><rect class="cm-row" x="40" y="44" width="110" height="20" rx="4"/><path class="ln" d="M50 51 H112 M50 57 H90"/><circle class="node" cx="24" cy="54" r="5"/><rect class="cm-row" x="40" y="74" width="110" height="20" rx="4"/><path class="ln" d="M50 81 H104 M50 87 H85"/><circle class="node" cx="24" cy="84" r="5"/><rect class="cm-row" x="40" y="104" width="110" height="20" rx="4"/><path class="ln" d="M50 111 H96 M50 117 H80"/><circle class="node" cx="24" cy="114" r="5"/><rect class="cm-climb" x="40" y="104" width="110" height="20" rx="4"/><circle class="cm-ms" cx="24" cy="24" r="5" style="animation-delay:4.4s"/><g class="cm-mag"><circle cx="172" cy="30" r="14"/><path d="M182 40 L194 52"/></g></svg>
-                    <div class="card-icon"><svg viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="SEO &amp; Search Visibility"><defs><linearGradient id="seoIconGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d4ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><circle cx="17" cy="17" r="11" fill="rgba(0,212,255,0.08)" stroke="url(#seoIconGrad)" stroke-width="3"/><path d="M25 25 L35 35" stroke="url(#seoIconGrad)" stroke-width="4" stroke-linecap="round"/><path d="M12 21 V18 M17 21 V14 M22 21 V11" stroke="#00ff9d" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+                    <div class="card-icon"><svg viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="SEO &amp; Search Visibility"><defs><linearGradient id="seoIconGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a8864a"/><stop offset="1" stop-color="#2b3a5c"/></linearGradient></defs><circle cx="17" cy="17" r="11" fill="rgba(168,134,74,0.08)" stroke="url(#seoIconGrad)" stroke-width="3"/><path d="M25 25 L35 35" stroke="url(#seoIconGrad)" stroke-width="4" stroke-linecap="round"/><path d="M12 21 V18 M17 21 V14 M22 21 V11" stroke="#2e6b4f" stroke-width="2.5" stroke-linecap="round"/></svg></div>
                     <h3 class="card-title">SEO &amp; Search Visibility</h3>
-                    <p class="card-description">Get found where customers look: on Google, on Maps, and in the answers AI assistants give.</p>
+                    <p class="card-description">Be found where your customers are looking: on Google, on Maps, and in the answers AI assistants give.</p>
                     <ul class="card-list">
                         <li>Technical &amp; local SEO audits</li>
                         <li>Google Business Profile optimization</li>
@@ -1298,10 +1296,10 @@
                 </div>
             </div>
 
-            <div class="reveal" style="margin-top:2.5rem;text-align:center;padding:1.5rem 1.25rem;border:1px solid var(--border);border-radius:14px;background:rgba(13,17,23,0.55);">
-                <p style="font-size:1.15rem;color:var(--text);margin-bottom:0.4rem;"><strong>Services start at $997/month</strong> and scale with what your business needs.</p>
-                <p style="font-size:0.95rem;color:#d3dce6;margin-bottom:1.1rem;">Every engagement is sized on a free 15-minute strategy call.</p>
-                <a href="booking.html" class="btn-primary" style="display:inline-block;text-decoration:none;">Book a free strategy call</a>
+            <div class="reveal price-note" style="margin-top:2.5rem;text-align:center;padding:1.5rem 1.25rem;border:1px solid var(--border);border-radius:14px;background:rgba(255,253,249,0.55);">
+                <p style="font-size:1.15rem;color:var(--text);margin-bottom:0.4rem;"><strong>Services start at $997/month</strong> and grow with what your business needs.</p>
+                <p style="font-size:0.95rem;color:#57514a;margin-bottom:1.1rem;">Every engagement begins with a complimentary 15-minute strategy call.</p>
+                <a href="booking.html" class="btn-primary" style="display:inline-block;text-decoration:none;">Book a complimentary call</a>
             </div>
         </div>
     </section>
@@ -1337,8 +1335,8 @@
                     <p class="mc-kicker">Monthly activity, June to October 2026</p>
                     <svg role="img" aria-label="Line chart. Profile interactions: 24 in June, 21 in July, then 98 in August, 129 in September and 136 in October. Direction requests: 0 in June and July, then 73 in August, 61 in September and 73 in October."></svg>
                     <ul class="mc-legend cs-legend">
-                        <li><span class="sw" style="background:#00d4ff"></span>Profile interactions</li>
-                        <li><span class="sw" style="background:#00ff9d"></span>Direction requests</li>
+                        <li><span class="sw" style="background:#a8864a"></span>Profile interactions</li>
+                        <li><span class="sw" style="background:#2e6b4f"></span>Direction requests</li>
                         <li class="cs-fp-item"><a class="cs-fp-btn" href="https://firstpriority.ai">firstpriority.ai</a></li>
                     </ul>
                 </div>
@@ -1357,9 +1355,9 @@
     <section id="services">
         <div class="section-container">
             <div class="section-header reveal">
-                <p class="section-label">Also offered</p>
+                <p class="section-label">Also available</p>
                 <h2 class="section-title gradient-text" style="font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;">More Services</h2>
-                <p class="section-description">Beyond our core work, we also build and run these, sized to what your business needs.</p>
+                <p class="section-description">Beyond our core work, we also design and run each of these, scaled to suit your business.</p>
             </div>
 
             <div class="grid-3">
@@ -1367,9 +1365,9 @@
                     <div class="card-photo cp-a" style="background-image:url(images/cards/card-web-iwc.webp)" aria-hidden="true"></div>
                     <div class="card-photo cp-b" style="background-image:url(images/cards/card-web-vm.webp)" aria-hidden="true"></div>
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><rect class="cm-win" pathLength="100" x="20" y="12" width="160" height="116" rx="6"/><path class="ln" d="M20 28 H180"/><circle class="node" cx="30" cy="20" r="2.5"/><circle class="node" cx="39" cy="20" r="2.5"/><circle class="node" cx="48" cy="20" r="2.5"/><rect class="cm-build" x="32" y="36" width="136" height="30" rx="3" style="animation-delay:0.5s"/><rect class="cm-type" x="32" y="74" width="96" height="5" rx="2" style="animation-delay:1s"/><rect class="cm-type" x="32" y="84" width="72" height="5" rx="2" style="animation-delay:1.3s"/><rect class="cm-build" x="140" y="74" width="28" height="24" rx="3" style="animation-delay:1.6s"/><rect class="cm-btn" x="32" y="100" width="46" height="14" rx="7"/><circle class="cm-click" cx="55" cy="107" r="8"/><path class="cm-cur" d="M55 107 L55 123 L59.5 118.5 L63 126 L66 124.5 L62.5 117 L68.5 117 Z"/></svg>
-                    <div class="card-icon"><svg viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="Website Creation"><defs><linearGradient id="webIconGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d4ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x="4" y="7" width="32" height="26" rx="4" fill="rgba(0,212,255,0.08)" stroke="url(#webIconGrad)" stroke-width="2.5"/><path d="M4 14 H36" stroke="url(#webIconGrad)" stroke-width="2"/><path d="M16 19 L12 23.5 L16 28 M24 19 L28 23.5 L24 28" fill="none" stroke="#00ff9d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <div class="card-icon"><svg viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="Website Creation"><defs><linearGradient id="webIconGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a8864a"/><stop offset="1" stop-color="#2b3a5c"/></linearGradient></defs><rect x="4" y="7" width="32" height="26" rx="4" fill="rgba(168,134,74,0.08)" stroke="url(#webIconGrad)" stroke-width="2.5"/><path d="M4 14 H36" stroke="url(#webIconGrad)" stroke-width="2"/><path d="M16 19 L12 23.5 L16 28 M24 19 L28 23.5 L24 28" fill="none" stroke="#2e6b4f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
                     <h3 class="card-title">Custom Websites</h3>
-                    <p class="card-description">Custom websites designed and built from scratch: fast, mobile-first, SEO-ready from day one, with booking, contact forms and AI chat built in.</p>
+                    <p class="card-description">Bespoke websites, designed and built from scratch: fast, beautiful on every phone, ready for search from day one, with booking, contact forms and AI chat built in.</p>
                 </div>
 
                 <div class="card reveal" style="animation-delay:0.10s">
@@ -1377,7 +1375,7 @@
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M30 35 L100 20"/><path class="ln" d="M30 35 L100 55"/><path class="ln" d="M30 35 L100 90"/><path class="ln" d="M30 35 L100 125"/><path class="ln" d="M30 70 L100 20"/><path class="ln" d="M30 70 L100 55"/><path class="ln" d="M30 70 L100 90"/><path class="ln" d="M30 70 L100 125"/><path class="ln" d="M30 105 L100 20"/><path class="ln" d="M30 105 L100 55"/><path class="ln" d="M30 105 L100 90"/><path class="ln" d="M30 105 L100 125"/><path class="ln" d="M100 20 L170 50"/><path class="ln" d="M100 20 L170 90"/><path class="ln" d="M100 55 L170 50"/><path class="ln" d="M100 55 L170 90"/><path class="ln" d="M100 90 L170 50"/><path class="ln" d="M100 90 L170 90"/><path class="ln" d="M100 125 L170 50"/><path class="ln" d="M100 125 L170 90"/><path class="flow" pathLength="100" d="M30 35 L100 20"/><path class="flow" pathLength="100" d="M30 70 L100 90" style="animation-delay:0.2s"/><path class="flow" pathLength="100" d="M30 105 L100 20" style="animation-delay:0.4s"/><path class="flow alt" pathLength="100" d="M100 20 L170 90" style="animation-delay:0.6s"/><path class="flow alt" pathLength="100" d="M100 55 L170 90" style="animation-delay:0.8s"/><path class="flow alt" pathLength="100" d="M100 90 L170 90" style="animation-delay:1.0s"/><path class="flow alt" pathLength="100" d="M100 125 L170 90" style="animation-delay:1.2s"/><circle class="node blink" cx="30" cy="35" r="6"/><circle class="node blink" cx="30" cy="70" r="6"/><circle class="node blink" cx="30" cy="105" r="6"/><circle class="node blink" cx="100" cy="20" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="100" cy="55" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="100" cy="90" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="100" cy="125" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="170" cy="50" r="6" style="animation-delay:1.2s"/><circle class="node blink" cx="170" cy="90" r="6" style="animation-delay:1.2s"/></svg>
                     <div class="card-icon"><img src="icons/icon_target_strategy.png" alt="AI Strategy &amp; Roadmap" width="40" height="40"></div>
                     <h3 class="card-title">AI Strategy &amp; Roadmap</h3>
-                    <p class="card-description">A practical plan for where AI pays off in your business, in what order, and what it will return.</p>
+                    <p class="card-description">A clear, practical plan for where AI earns its place in your business, in what order, and what to expect in return.</p>
                 </div>
 
                 <div class="card reveal" style="animation-delay:0.15s">
@@ -1385,7 +1383,7 @@
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M30 35 L100 20"/><path class="ln" d="M30 35 L100 55"/><path class="ln" d="M30 35 L100 90"/><path class="ln" d="M30 35 L100 125"/><path class="ln" d="M30 70 L100 20"/><path class="ln" d="M30 70 L100 55"/><path class="ln" d="M30 70 L100 90"/><path class="ln" d="M30 70 L100 125"/><path class="ln" d="M30 105 L100 20"/><path class="ln" d="M30 105 L100 55"/><path class="ln" d="M30 105 L100 90"/><path class="ln" d="M30 105 L100 125"/><path class="ln" d="M100 20 L170 50"/><path class="ln" d="M100 20 L170 90"/><path class="ln" d="M100 55 L170 50"/><path class="ln" d="M100 55 L170 90"/><path class="ln" d="M100 90 L170 50"/><path class="ln" d="M100 90 L170 90"/><path class="ln" d="M100 125 L170 50"/><path class="ln" d="M100 125 L170 90"/><path class="flow" pathLength="100" d="M30 35 L100 20"/><path class="flow" pathLength="100" d="M30 70 L100 90" style="animation-delay:0.2s"/><path class="flow" pathLength="100" d="M30 105 L100 20" style="animation-delay:0.4s"/><path class="flow alt" pathLength="100" d="M100 20 L170 90" style="animation-delay:0.6s"/><path class="flow alt" pathLength="100" d="M100 55 L170 90" style="animation-delay:0.8s"/><path class="flow alt" pathLength="100" d="M100 90 L170 90" style="animation-delay:1.0s"/><path class="flow alt" pathLength="100" d="M100 125 L170 90" style="animation-delay:1.2s"/><circle class="node blink" cx="30" cy="35" r="6"/><circle class="node blink" cx="30" cy="70" r="6"/><circle class="node blink" cx="30" cy="105" r="6"/><circle class="node blink" cx="100" cy="20" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="100" cy="55" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="100" cy="90" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="100" cy="125" r="6" style="animation-delay:0.6s"/><circle class="node blink" cx="170" cy="50" r="6" style="animation-delay:1.2s"/><circle class="node blink" cx="170" cy="90" r="6" style="animation-delay:1.2s"/></svg>
                     <div class="card-icon"><img src="icons/icon_book_training.png" alt="AI Training &amp; Workshops" width="40" height="40"></div>
                     <h3 class="card-title">AI Training &amp; Workshops</h3>
-                    <p class="card-description">Hands-on AI training for owners and teams, from executive briefings to prompt engineering.</p>
+                    <p class="card-description">Unhurried, hands-on AI training for owners and teams, from executive briefings to prompt engineering.</p>
                 </div>
 
                 <div class="card reveal" style="animation-delay:0.20s">
@@ -1393,7 +1391,7 @@
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M28 70 H92"/><path class="ln" d="M92 70 L176 22"/><path class="ln" d="M92 70 L184 70"/><path class="ln" d="M92 70 L176 118"/><path class="flow" pathLength="100" d="M28 70 H92"/><path class="flow alt" pathLength="100" d="M92 70 L176 22" style="animation-delay:0.6s"/><path class="flow grn" pathLength="100" d="M92 70 L184 70" style="animation-delay:1.2s"/><path class="flow" pathLength="100" d="M92 70 L176 118" style="animation-delay:1.8s"/><circle class="node blink" cx="176" cy="22" r="6" style="animation-delay:1.2s"/><circle class="node blink" cx="184" cy="70" r="6" style="animation-delay:1.8s"/><circle class="node blink" cx="176" cy="118" r="6" style="animation-delay:2.4s"/><circle class="cm-ring" cx="28" cy="70" r="9"/><circle class="cm-ring" cx="28" cy="70" r="9" style="animation-delay:1.2s"/><circle class="node" cx="28" cy="70" r="8"/><circle cx="28" cy="70" r="3" fill="var(--accent2)"/><circle class="cm-hub" cx="92" cy="70" r="8"/></svg>
                     <div class="card-icon"><img src="icons/icon_headset_callrouting.png" alt="Call Routing &amp; Dispatch" width="40" height="40"></div>
                     <h3 class="card-title">AI Answering &amp; Dispatch</h3>
-                    <p class="card-description">AI voice agents that answer every call, qualify the caller, and route or dispatch to the right person or job in real time — bilingual, 24/7, and never sends a lead to voicemail.</p>
+                    <p class="card-description">A gracious AI voice that answers every call in two languages, day or night, understands what the caller needs, and sends them to the right person or job. No lead goes to voicemail.</p>
                 </div>
 
                 <div class="card reveal" style="animation-delay:0.25s">
@@ -1401,7 +1399,7 @@
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><circle class="ln" cx="110" cy="70" r="48"/><circle class="flow" pathLength="100" cx="110" cy="70" r="48"/><circle class="flow alt" pathLength="100" cx="110" cy="70" r="48" style="animation-delay:0.8s"/><circle class="flow grn" pathLength="100" cx="110" cy="70" r="48" style="animation-delay:1.6s"/><circle class="node blink" cx="110" cy="22" r="6"/><circle class="node blink" cx="158" cy="70" r="6" style="animation-delay:0.75s"/><circle class="node blink" cx="110" cy="118" r="6" style="animation-delay:1.5s"/><circle class="node blink" cx="62" cy="70" r="6" style="animation-delay:2.25s"/><g transform="translate(110 70)"><path class="cm-gear ccw" d="M15.0 0.0 L19.8 2.8 L18.5 7.7 L12.9 7.6 L10.6 10.6 L12.0 16.0 L7.7 18.5 L3.7 14.5 L0.0 15.0 L-2.8 19.8 L-7.7 18.5 L-7.6 12.9 L-10.6 10.6 L-16.0 12.0 L-18.5 7.7 L-14.5 3.7 L-15.0 0.0 L-19.8 -2.8 L-18.5 -7.7 L-12.9 -7.6 L-10.6 -10.6 L-12.0 -16.0 L-7.7 -18.5 L-3.7 -14.5 L-0.0 -15.0 L2.8 -19.8 L7.7 -18.5 L7.6 -12.9 L10.6 -10.6 L16.0 -12.0 L18.5 -7.7 L14.5 -3.7Z"/></g><circle class="node" cx="110" cy="70" r="5"/></svg>
                     <div class="card-icon"><img src="icons/icon_refresh_automation.png" alt="Process Automation" width="40" height="40"></div>
                     <h3 class="card-title">Process Automation</h3>
-                    <p class="card-description">Intelligent automation to streamline operations and reduce costs</p>
+                    <p class="card-description">Quiet automation that takes care of routine work and reduces costs</p>
                 </div>
 
                 <div class="card reveal" style="animation-delay:0.30s">
@@ -1409,7 +1407,7 @@
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M15 125 H190"/><rect class="cm-bar" x="22" y="85" width="16" height="40" rx="2"/><rect class="cm-bar" x="50" y="63" width="16" height="62" rx="2" style="animation-delay:0.15s"/><rect class="cm-bar" x="78" y="75" width="16" height="50" rx="2" style="animation-delay:0.3s"/><rect class="cm-bar" x="106" y="47" width="16" height="78" rx="2" style="animation-delay:0.45s"/><rect class="cm-bar" x="134" y="55" width="16" height="70" rx="2" style="animation-delay:0.6s"/><rect class="cm-bar" x="162" y="27" width="16" height="98" rx="2" style="animation-delay:0.75s"/><path class="cm-route" pathLength="100" d="M30 77 L58 55 L86 67 L114 39 L142 47 L170 19"/></svg>
                     <div class="card-icon"><img src="icons/icon_chart_analytics.png" alt="Data Analytics" width="40" height="40"></div>
                     <h3 class="card-title">Data Analytics</h3>
-                    <p class="card-description">Advanced analytics and business intelligence powered by AI</p>
+                    <p class="card-description">A clear view of your business, with AI-powered analytics and reporting</p>
                 </div>
 
                 <div class="card reveal" style="animation-delay:0.35s">
@@ -1417,7 +1415,7 @@
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><rect class="cm-bub" x="15" y="12" width="110" height="30" rx="12"/><rect class="cm-bub alt" x="75" y="54" width="110" height="30" rx="12" style="animation-delay:1s"/><rect class="cm-bub" x="15" y="96" width="62" height="30" rx="12" style="animation-delay:2s"/><path class="ln" d="M28 24 H100 M28 31 H80 M88 66 H170 M88 73 H150"/><circle class="cm-dot" cx="33" cy="111" r="3"/><circle class="cm-dot" cx="46" cy="111" r="3" style="animation-delay:0.15s"/><circle class="cm-dot" cx="59" cy="111" r="3" style="animation-delay:0.3s"/></svg>
                     <div class="card-icon"><img src="icons/icon_chat_nlp.png" alt="Natural Language Processing" width="40" height="40"></div>
                     <h3 class="card-title">Natural Language Processing</h3>
-                    <p class="card-description">Chatbots, sentiment analysis, and document processing solutions</p>
+                    <p class="card-description">Chat assistants, customer sentiment and document processing, handled with care</p>
                 </div>
 
                 <div class="card reveal" style="animation-delay:0.40s">
@@ -1425,7 +1423,7 @@
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="cm-rock" d="M45 130 L175 20"/><circle class="cm-pt" cx="40" cy="40" r="4" fill="var(--accent)"/><circle class="cm-pt" cx="65" cy="28" r="4" fill="var(--accent)" style="animation-delay:0.3s"/><circle class="cm-pt" cx="35" cy="72" r="4" fill="var(--accent)" style="animation-delay:0.6s"/><circle class="cm-pt" cx="72" cy="58" r="4" fill="var(--accent)" style="animation-delay:0.9s"/><circle class="cm-pt" cx="55" cy="95" r="4" fill="var(--accent)" style="animation-delay:1.2s"/><circle class="cm-pt" cx="95" cy="35" r="4" fill="var(--accent)" style="animation-delay:1.5s"/><circle class="cm-pt" cx="135" cy="105" r="4" fill="var(--accent3)" style="animation-delay:0.15s"/><circle class="cm-pt" cx="158" cy="82" r="4" fill="var(--accent3)" style="animation-delay:0.45s"/><circle class="cm-pt" cx="165" cy="115" r="4" fill="var(--accent3)" style="animation-delay:0.75s"/><circle class="cm-pt" cx="118" cy="124" r="4" fill="var(--accent3)" style="animation-delay:1.05s"/><circle class="cm-pt" cx="182" cy="98" r="4" fill="var(--accent3)" style="animation-delay:1.35s"/><circle class="cm-pt" cx="140" cy="70" r="4" fill="var(--accent3)" style="animation-delay:1.65s"/><circle class="cm-ring" cx="178" cy="30" r="6"/><circle cx="178" cy="30" r="3.5" fill="var(--accent2)"/></svg>
                     <div class="card-icon"><img src="icons/icon_robot_ml.png" alt="Machine Learning" width="40" height="40"></div>
                     <h3 class="card-title">Machine Learning</h3>
-                    <p class="card-description">Custom ML models for prediction, classification, and anomaly detection</p>
+                    <p class="card-description">Custom models that predict, sort, and notice what is out of the ordinary</p>
                 </div>
 
                 <div class="card reveal" style="animation-delay:0.45s">
@@ -1433,7 +1431,7 @@
                     <svg class="card-motion" viewBox="0 0 200 140" aria-hidden="true" focusable="false"><path class="ln" d="M40 70 L130 26"/><path class="ln" d="M40 70 L130 70"/><path class="ln" d="M40 70 L130 114"/><path class="flow" pathLength="100" d="M40 70 L130 26"/><path class="flow alt" pathLength="100" d="M40 70 L130 70" style="animation-delay:0.8s"/><path class="flow grn" pathLength="100" d="M40 70 L130 114" style="animation-delay:1.6s"/><rect class="cm-item" x="130" y="12" width="56" height="28" rx="5" style="animation-delay:0.5s"/><rect class="cm-item" x="130" y="56" width="56" height="28" rx="5" style="animation-delay:1.5s"/><rect class="cm-item" x="130" y="100" width="56" height="28" rx="5" style="animation-delay:2.5s"/><circle class="cm-hub" cx="40" cy="70" r="10"/></svg>
                     <div class="card-icon"><img src="icons/icon_target2_recommendation.png" alt="Recommendation Systems" width="40" height="40"></div>
                     <h3 class="card-title">Recommendation Systems</h3>
-                    <p class="card-description">Personalized recommendations to enhance customer experience</p>
+                    <p class="card-description">Thoughtful, personal recommendations for every customer</p>
                 </div>
             </div>
         </div>
@@ -1495,14 +1493,14 @@
 
             <div class="mc-bridge reveal">
                 <p class="mc-bridge-text">
-                    <strong>Missed calls are just one leak.</strong>
-                    Our technical consulting finds the rest: we map where your business loses time and customers,
+                    <strong>Missed calls are only the beginning.</strong>
+                    Our technical consulting looks further: we map where your business loses time and customers,
                     then build the software, automation and SEO to fix it.
                 </p>
                 <div class="mc-bridge-actions">
-                    <a href="#consulting" class="btn-primary">Explore our core services</a>
+                    <a href="#consulting" class="btn-primary">Explore Our Core Services</a>
                     <a href="booking.html" class="btn-primary btn-shine">Book Now</a>
-                    <a href="#try-sarah" class="btn-secondary">Hear Sarah answer</a>
+                    <a href="#try-sarah" class="btn-secondary">Hear Sarah Answer</a>
                 </div>
             </div>
         </div>
@@ -1514,49 +1512,49 @@
     <section id="try-sarah">
         <div class="section-container">
             <div class="cta-card reveal">
-                <p class="section-label" style="justify-content:center;">Hear it yourself</p>
-                <h2 class="section-title gradient-text" style="font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;">Talk to Sarah Right Now</h2>
+                <p class="section-label" style="justify-content:center;">A gracious welcome</p>
+                <h2 class="section-title gradient-text" style="font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;">Meet Sarah</h2>
                 <p class="section-description" style="margin: 0 auto 2rem; text-align:center;">
-                    This isn't a mockup. Call the number below and Sarah — our live AI receptionist — will answer, right now, 24/7.
-                    She's one example of what we build: a bilingual AI agent that answers every call, qualifies the caller, and books or routes the job.
+                    Call the number below and Sarah, our live AI receptionist, will answer, day or night.
+                    She is one example of what we build: a bilingual AI agent that welcomes every caller, understands what they need, and books or routes the job.
                 </p>
                 <div class="hero-buttons">
                     <a href="tel:+18316619911" class="btn-primary" style="display:inline-block; font-size:1.25rem; padding:1rem 2.5rem;">
                         Call (831) 661-9911
                     </a>
                     <a href="booking.html" class="btn-secondary" style="display:inline-block; font-size:1.05rem; padding:1rem 2rem; text-decoration:none;">
-                        Get one for your business
+                        Arrange one for your business
                     </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <hr class="section-divider">
+    <div class="shine-line" aria-hidden="true"></div>
 
     <!-- CTA -->
     <section id="contact">
         <div class="section-container">
             <div class="cta-card reveal">
-                <p class="section-label" style="justify-content:center;">Ready to deploy</p>
-                <h2 class="section-title gradient-text" style="font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;">Get Started Today</h2>
+                <p class="section-label" style="justify-content:center;">Begin here</p>
+                <h2 class="section-title gradient-text" style="font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;">Let Us Look After the Details</h2>
                 <p class="section-description" style="margin: 0 auto 2rem; text-align:center;">
-                    Tell us what you need. Services start at $997/month and scale with your needs; we size every engagement on a free 15-minute consultation.
+                    Tell us a little about your business. Services start at $997/month and grow with your needs, and every engagement begins with a complimentary 15-minute consultation.
                 </p>
                 <form id="contactForm" style="max-width:32rem;margin:0 auto 2rem;text-align:left;" onsubmit="return submitContactForm(event)">
-                    <input type="text" id="cfName" placeholder="Name" required style="width:100%;margin-bottom:0.75rem;padding:0.75rem 1rem;background:rgba(13,17,23,0.6);border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:0.95rem;">
-                    <input type="email" id="cfEmail" placeholder="Email" required style="width:100%;margin-bottom:0.75rem;padding:0.75rem 1rem;background:rgba(13,17,23,0.6);border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:0.95rem;">
-                    <input type="tel" id="cfPhone" placeholder="Phone (optional)" style="width:100%;margin-bottom:0.75rem;padding:0.75rem 1rem;background:rgba(13,17,23,0.6);border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:0.95rem;">
-                    <textarea id="cfMessage" placeholder="How can we help?" rows="3" style="width:100%;margin-bottom:1rem;padding:0.75rem 1rem;background:rgba(13,17,23,0.6);border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:0.95rem;font-family:inherit;resize:vertical;"></textarea>
-                    <label style="display:flex;gap:0.6rem;align-items:flex-start;margin-bottom:1.25rem;font-size:0.9rem;color:#d3dce6;line-height:1.5;cursor:pointer;">
+                    <input type="text" id="cfName" placeholder="Name" required style="width:100%;margin-bottom:0.75rem;padding:0.75rem 1rem;background:rgba(255,253,249,0.6);border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:0.95rem;">
+                    <input type="email" id="cfEmail" placeholder="Email" required style="width:100%;margin-bottom:0.75rem;padding:0.75rem 1rem;background:rgba(255,253,249,0.6);border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:0.95rem;">
+                    <input type="tel" id="cfPhone" placeholder="Phone (optional)" style="width:100%;margin-bottom:0.75rem;padding:0.75rem 1rem;background:rgba(255,253,249,0.6);border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:0.95rem;">
+                    <textarea id="cfMessage" placeholder="How can we help?" rows="3" style="width:100%;margin-bottom:1rem;padding:0.75rem 1rem;background:rgba(255,253,249,0.6);border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:0.95rem;font-family:inherit;resize:vertical;"></textarea>
+                    <label style="display:flex;gap:0.6rem;align-items:flex-start;margin-bottom:1.25rem;font-size:0.9rem;color:#57514a;line-height:1.5;cursor:pointer;">
                         <input type="checkbox" id="cfSmsConsent" style="margin-top:0.2rem;flex-shrink:0;">
                         <span>I agree to receive text messages from FirstPriority AI at the number provided. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. See our <a href="privacy.html" style="color:var(--accent);">Privacy Policy</a> and <a href="terms.html" style="color:var(--accent);">Terms</a>.</span>
                     </label>
-                    <button type="submit" class="btn-primary btn-lg" style="width:100%;">Send Message</button>
+                    <button type="submit" class="btn-primary btn-lg" style="width:100%;">Send Your Message</button>
                     <p id="cfStatus" style="margin-top:0.75rem;font-size:0.95rem;text-align:center;"></p>
                 </form>
-                <p style="font-size:0.95rem;color:#d3dce6;margin-bottom:1rem;">or</p>
-                <button class="btn-primary btn-lg" onclick="window.location.href='booking.html'">Book Free Consultation</button>
+                <p style="font-size:0.95rem;color:#57514a;margin-bottom:1rem;">or</p>
+                <button class="btn-primary btn-lg" onclick="window.location.href='booking.html'">Book a Complimentary Consultation</button>
             </div>
         </div>
     </section>
@@ -1591,7 +1589,7 @@
             </div>
             <div class="footer-copyright">© 2026 FirstPriority.AI</div>
         </div>
-    <a href="https://www.linkedin.com/in/first-priorityai-188ab1411/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:0.5rem 1.25rem;border:1px solid #1e2d3d;border-radius:6px;color:#d3dce6;text-decoration:none;font-size:0.85rem;letter-spacing:0.05em;text-transform:uppercase;transition:all 0.3s;" onmouseover="this.style.borderColor='#00d4ff';this.style.color='#00d4ff'" onmouseout="this.style.borderColor='#1e2d3d';this.style.color='#d3dce6'"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+    <a href="https://www.linkedin.com/in/first-priorityai-188ab1411/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:0.5rem 1.25rem;border:1px solid #e0d5c0;border-radius:6px;color:#57514a;text-decoration:none;font-size:0.85rem;letter-spacing:0.05em;text-transform:uppercase;transition:all 0.3s;"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
 </footer>
 <style>
   #fp-chat-btn {
@@ -1601,17 +1599,17 @@
     width: 58px;
     height: 58px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #7c3aed, #00d4ff);
+    background: linear-gradient(135deg, #7c3aed, #a8864a);
     border: none;
     cursor: pointer;
     z-index: 9999;
-    box-shadow: 0 4px 24px rgba(0,212,255,0.4);
+    box-shadow: 0 4px 24px rgba(168,134,74,0.4);
     display: flex;
     align-items: center;
     justify-content: center;
     transition: transform 0.2s, box-shadow 0.2s;
   }
-  #fp-chat-btn:hover { transform: scale(1.08); box-shadow: 0 6px 32px rgba(0,212,255,0.6); }
+  #fp-chat-btn:hover { transform: scale(1.08); box-shadow: 0 6px 32px rgba(168,134,74,0.6); }
   #fp-chat-btn svg { width: 26px; height: 26px; }
   #fp-chat-window {
     position: fixed;
@@ -1619,8 +1617,8 @@
     right: 28px;
     width: 360px;
     max-height: 520px;
-    background: #0d1117;
-    border: 1px solid #1e2d3d;
+    background: #fffdf9;
+    border: 1px solid #e0d5c0;
     border-radius: 16px;
     display: none;
     flex-direction: column;
@@ -1651,7 +1649,7 @@
   #fp-chat-header {
     padding: 14px 18px;
     background: #080c10;
-    border-bottom: 1px solid #1e2d3d;
+    border-bottom: 1px solid #e0d5c0;
     display: flex;
     align-items: center;
     gap: 10px;
@@ -1663,13 +1661,13 @@
   }
   /* One quick swell + cyan glow every 5 seconds, then rest */
   @keyframes fp-logo-pulse {
-    0%, 76%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(0,212,255,0); }
-    86% { transform: scale(1.12); box-shadow: 0 0 0 5px rgba(0,212,255,0.28), 0 0 14px rgba(0,212,255,0.55); }
+    0%, 76%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(168,134,74,0); }
+    86% { transform: scale(1.12); box-shadow: 0 0 0 5px rgba(168,134,74,0.28), 0 0 14px rgba(168,134,74,0.55); }
   }
   @media (prefers-reduced-motion: reduce) { .fp-avatar { animation: none; } }
-  .fp-header-name { font-size: 14px; font-weight: 600; color: #e2e8f0; line-height: 1; }
-  .fp-header-status { font-size: 12px; color: #00ff9d; margin-top: 3px; display: flex; align-items: center; gap: 4px; }
-  .fp-status-dot { width: 6px; height: 6px; border-radius: 50%; background: #00ff9d; box-shadow: 0 0 6px #00ff9d; animation: fp-pulse 2s infinite; }
+  .fp-header-name { font-size: 14px; font-weight: 600; color: #17171a; line-height: 1; }
+  .fp-header-status { font-size: 12px; color: #2e6b4f; margin-top: 3px; display: flex; align-items: center; gap: 4px; }
+  .fp-status-dot { width: 6px; height: 6px; border-radius: 50%; background: #2e6b4f; box-shadow: 0 0 6px #2e6b4f; animation: fp-pulse 2s infinite; }
   @keyframes fp-pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
   #fp-chat-close {
     margin-left: auto; flex-shrink: 0; width: 30px; height: 30px; border-radius: 8px;
@@ -1683,29 +1681,29 @@
     display: flex; flex-direction: column; gap: 10px; max-height: 340px;
   }
   #fp-chat-messages::-webkit-scrollbar { width: 4px; }
-  #fp-chat-messages::-webkit-scrollbar-thumb { background: #1e2d3d; border-radius: 2px; }
+  #fp-chat-messages::-webkit-scrollbar-thumb { background: #e0d5c0; border-radius: 2px; }
   .fp-msg {
     max-width: 82%; padding: 10px 14px; border-radius: 12px;
     font-size: 14px; line-height: 1.5; animation: fp-slide 0.2s ease;
   }
   @keyframes fp-slide { from{opacity:0;transform:translateY(6px)} to{opacity:1;transform:translateY(0)} }
-  .fp-msg.sarah { background: #131920; border: 1px solid #1e2d3d; color: #e2e8f0; align-self: flex-start; border-bottom-left-radius: 4px; }
-  .fp-msg.user { background: linear-gradient(135deg,#00d4ff22,#00ff9d22); border: 1px solid #00d4ff44; color: #e2e8f0; align-self: flex-end; border-bottom-right-radius: 4px; }
+  .fp-msg.sarah { background: #f3ede1; border: 1px solid #e0d5c0; color: #17171a; align-self: flex-start; border-bottom-left-radius: 4px; }
+  .fp-msg.user { background: linear-gradient(135deg,#00d4ff22,#00ff9d22); border: 1px solid #00d4ff44; color: #17171a; align-self: flex-end; border-bottom-right-radius: 4px; }
   .fp-typing { display: flex; gap: 4px; align-items: center; padding: 10px 14px; }
-  .fp-typing span { width: 6px; height: 6px; border-radius: 50%; background: #00d4ff; animation: fp-bounce 1.2s infinite; }
+  .fp-typing span { width: 6px; height: 6px; border-radius: 50%; background: #a8864a; animation: fp-bounce 1.2s infinite; }
   .fp-typing span:nth-child(2){animation-delay:0.2s} .fp-typing span:nth-child(3){animation-delay:0.4s}
   @keyframes fp-bounce { 0%,60%,100%{transform:translateY(0)} 30%{transform:translateY(-6px)} }
-  #fp-chat-input-row { padding: 12px; border-top: 1px solid #1e2d3d; display: flex; gap: 8px; background: #080c10; }
+  #fp-chat-input-row { padding: 12px; border-top: 1px solid #e0d5c0; display: flex; gap: 8px; background: #080c10; }
   #fp-chat-input {
-    flex: 1; background: #131920; border: 1px solid #1e2d3d;
-    border-radius: 8px; padding: 9px 12px; color: #e2e8f0;
+    flex: 1; background: #f3ede1; border: 1px solid #e0d5c0;
+    border-radius: 8px; padding: 9px 12px; color: #17171a;
     font-size: 14px; outline: none; font-family: inherit; resize: none; height: 38px;
   }
   #fp-chat-input:focus { border-color: #00d4ff44; }
-  #fp-chat-input::placeholder { color: #d3dce6; }
+  #fp-chat-input::placeholder { color: #57514a; }
   #fp-chat-send {
     width: 38px; height: 38px; border-radius: 8px;
-    background: linear-gradient(135deg, #00d4ff, #00ff9d);
+    background: linear-gradient(135deg, #a8864a, #2e6b4f);
     border: none; cursor: pointer; display: flex; align-items: center; justify-content: center;
     transition: opacity 0.2s;
   }
@@ -1764,8 +1762,8 @@
     if(role==='sarah') {
       // Convert markdown links to HTML and plain URLs to clickable links
       let html = text
-        .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" style="color:#00d4ff;text-decoration:underline;">$1</a>')
-        .replace(/(?<!href=["'])(https?:\/\/[^\s<>"]+)/g, '<a href="$1" target="_blank" style="color:#00d4ff;text-decoration:underline;">$1</a>');
+        .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" style="color:#a8864a;text-decoration:underline;">$1</a>')
+        .replace(/(?<!href=["'])(https?:\/\/[^\s<>"]+)/g, '<a href="$1" target="_blank" style="color:#a8864a;text-decoration:underline;">$1</a>');
       div.innerHTML = html;
     } else { div.textContent = text; }
     messages.appendChild(div);
@@ -1876,7 +1874,7 @@
           const d2 = dx*dx + dy*dy;
           if(d2 < 8100){
             const o = 0.06 * (1 - Math.sqrt(d2)/90);
-            ctx.strokeStyle = 'rgba(0,212,255,' + o + ')';
+            ctx.strokeStyle = 'rgba(168,134,74,' + o + ')';
             ctx.lineWidth = 0.5;
             ctx.beginPath();
             ctx.moveTo(pixels[i].x, pixels[i].y);
@@ -2181,7 +2179,7 @@
         const s = S.steps[i];
         if(s.star !== undefined) continue;
         const [sx, sy] = at(s.x, s.y), age = shown - i;
-        zx.fillStyle = age < 6 ? 'rgba(' + TONES[3] + ',' + (0.75*conA) + ')' : 'rgba(0,212,255,' + (0.3*conA) + ')';
+        zx.fillStyle = age < 6 ? 'rgba(' + TONES[3] + ',' + (0.75*conA) + ')' : 'rgba(168,134,74,' + (0.3*conA) + ')';
         zx.fillRect(sx, sy, px, px);
       }
       // stars, flashing gold once a line reaches them; the gold lifts as the finished constellation re-flows
@@ -2189,7 +2187,7 @@
       for(let i=0;i<S.stars.length;i++){
         const [sx, sy] = at(S.stars[i][0], S.stars[i][1]);
         const tw = 0.75 + 0.25*Math.sin(z.t*0.05 + i);
-        zx.fillStyle = 'rgba(0,212,255,' + (0.14*conA*tw) + ')';
+        zx.fillStyle = 'rgba(168,134,74,' + (0.14*conA*tw) + ')';
         zx.fillRect(sx - c1, sy - c1, px + 2*c1, px + 2*c1);
         zx.fillStyle = 'rgba(226,240,255,' + (0.8*conA*tw) + ')';
         zx.fillRect(sx, sy, px, px);
@@ -2232,7 +2230,7 @@
       const lw = zx.measureText(label).width, grad = zx.createLinearGradient(ox, 0, ox + lw, 0);
       grad.addColorStop(0, 'rgba(226,232,240,' + (0.95*fade) + ')');
       grad.addColorStop(0.45, 'rgba(226,232,240,' + (0.95*fade) + ')');
-      grad.addColorStop(1, 'rgba(0,212,255,' + fade + ')');
+      grad.addColorStop(1, 'rgba(168,134,74,' + fade + ')');
       zx.fillStyle = grad;
       zx.fillText(label, ox, oy + z.size + fs + 6);
       zx.shadowBlur = 0; zx.shadowColor = 'transparent';
@@ -2292,43 +2290,14 @@
 })();
 </script>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.net.min.js"></script>
-<script>
-  // Skip the net entirely for visitors who asked for reduced motion.
-  var fpReduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var fpVantaEffect = fpReduceMotion ? null : VANTA.NET({
-    el: "#home",
-    mouseControls: true,
-    touchControls: true,
-    gyroControls: false,
-    minHeight: 200.00,
-    minWidth: 200.00,
-    scale: 1.00,
-    scaleMobile: 1.00,
-    color: 0x00d4ff,
-    backgroundColor: 0x080c10,
-    backgroundAlpha: 0.0,
-    maxDistance: 17.00,
-    spacing: 20.00
-  });
-  // Force the Vanta canvas behind the hero text/buttons, no matter what
-  // inline styles Vanta itself sets.
-  if (fpVantaEffect && fpVantaEffect.renderer && fpVantaEffect.renderer.domElement) {
-    var fpVantaCanvas = fpVantaEffect.renderer.domElement;
-    fpVantaCanvas.style.position = 'absolute';
-    fpVantaCanvas.style.top = '0';
-    fpVantaCanvas.style.left = '0';
-    fpVantaCanvas.style.zIndex = '1';
-  }
-</script>
+
 <script>
 async function submitContactForm(e){
   e.preventDefault();
   const status = document.getElementById('cfStatus');
   const btn = e.target.querySelector('button[type="submit"]');
   status.textContent = 'Sending...';
-  status.style.color = '#d3dce6';
+  status.style.color = '#57514a';
   btn.disabled = true;
   try {
     const res = await fetch('https://agent.firstpriority.ai/api/contact', {
@@ -2348,7 +2317,7 @@ async function submitContactForm(e){
     document.getElementById('contactForm').reset();
   } catch (err) {
     status.textContent = 'Something went wrong. Please email fprioai@gmail.com or call (831) 661-9911.';
-    status.style.color = '#f87171';
+    status.style.color = '#b3261e';
   } finally {
     btn.disabled = false;
   }

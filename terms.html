@@ -7,15 +7,14 @@
 <meta name="description" content="Terms of service for FirstPriority.AI's website, AI answering service, consulting and SEO services.">
 <link rel="canonical" href="https://firstpriority.ai/terms.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root {
   --bg: #080c10;
   --surface: #0d1520;
-  --border: #1e2d3d;
-  --text: #e2e8f0;
-  --muted: #d3dce6;
-  --accent: #00d4ff;
+  --border: #e0d5c0;
+  --text: #17171a;
+  --muted: #57514a;
+  --accent: #a8864a;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; line-height: 1.7; }
@@ -23,7 +22,7 @@ header {
   position: fixed; top: 0; left: 0; right: 0; z-index: 50;
   padding: 1.25rem 2rem;
   border-bottom: 1px solid var(--border);
-  background: rgba(8,12,16,0.95);
+  background: rgba(18,26,43,0.95);
   backdrop-filter: blur(24px);
 }
 .header-container {
@@ -61,7 +60,7 @@ h1 {
     display: inline-block; padding-bottom: 0.1em;
     background-image:
         linear-gradient(105deg, transparent 40%, rgba(235,252,255,0.95) 50%, transparent 60%),
-        linear-gradient(180deg, #b8f3ff 0%, #00d4ff 45%, #0067b8 100%);
+        linear-gradient(180deg, #b8f3ff 0%, #a8864a 45%, #0067b8 100%);
     background-size: 250% 100%, 100% 100%; background-repeat: no-repeat;
     -webkit-background-clip: text; background-clip: text;
     -webkit-text-fill-color: transparent; color: transparent;
@@ -88,8 +87,8 @@ h2 {
   color: var(--accent); margin: 2.5rem 0 0.75rem;
   letter-spacing: -0.01em;
 }
-p { color: #d3dce6; margin-bottom: 1rem; font-size: 0.95rem; }
-ul { color: #d3dce6; padding-left: 1.5rem; margin-bottom: 1rem; font-size: 0.95rem; }
+p { color: #57514a; margin-bottom: 1rem; font-size: 0.95rem; }
+ul { color: #57514a; padding-left: 1.5rem; margin-bottom: 1rem; font-size: 0.95rem; }
 ul li { margin-bottom: 0.4rem; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -116,13 +115,12 @@ footer {
   .footer-links { justify-content: center; flex-wrap: wrap; }
 }
 </style>
+<link rel="stylesheet" href="carmel.css">
 </head>
 <body>
 <header>
   <div class="header-container">
-    <a href="/" class="logo-wrap">
-      <img class="logo-img" src="logo.png" alt="FirstPriority.ai" width="205" height="36">
-    </a>
+    <a class="fp-brand" href="index.html" aria-label="FirstPriority.Ai home"><img src="logo.png" alt="" width="205" height="36"><span aria-hidden="true">.Ai</span></a>
     <button class="btn-primary" onclick="window.location.href='booking.html'">Book Consultation</button>
   </div>
 </header>
