@@ -93,7 +93,7 @@
         .form-title { font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', Georgia, serif; font-size: 1rem; font-weight: 700; margin-bottom: 1.25rem; color: var(--text); }
         .required { color: var(--accent); }
     </style>
-<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"><link rel="icon" type="image/x-icon" href="favicon.ico"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"><link rel="stylesheet" href="carmel.css">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"><link rel="icon" type="image/x-icon" href="favicon.ico"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"><link rel="stylesheet" href="carmel.css?v=20261223b">
 </head>
 <body>
 <canvas id="fp-particles" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;"></canvas>
@@ -129,80 +129,44 @@
                 </div>
             </div>
             <div class="form-card">
-                <div id="formView">
+                <form id="formView" novalidate>
                     <div class="form-title">Your details</div>
                     <div class="form-row">
-                        <div class="form-group"><label>First name <span class="required">*</span></label><input type="text" id="firstName" placeholder="Jane"></div>
-                        <div class="form-group"><label>Last name <span class="required">*</span></label><input type="text" id="lastName" placeholder="Smith"></div>
+                        <div class="form-group"><label for="firstName">First name <span class="required">*</span></label><input type="text" id="firstName" autocomplete="given-name" required placeholder="Jane"></div>
+                        <div class="form-group"><label for="lastName">Last name <span class="required">*</span></label><input type="text" id="lastName" autocomplete="family-name" required placeholder="Smith"></div>
                     </div>
-                    <div class="form-group"><label>Email <span class="required">*</span></label><input type="email" id="email" placeholder="jane@company.com"></div>
+                    <div class="form-group"><label for="email">Email <span class="required">*</span></label><input type="email" id="email" autocomplete="email" required placeholder="jane@company.com"></div>
                     <div class="form-row">
-                        <div class="form-group"><label>Phone</label><input type="tel" id="phone" placeholder="+1 (555) 000-0000"></div>
-                        <div class="form-group"><label>Company</label><input type="text" id="company" placeholder="Acme Corp"></div>
+                        <div class="form-group"><label for="phone">Phone</label><input type="tel" id="phone" autocomplete="tel" placeholder="+1 (555) 000-0000"></div>
+                        <div class="form-group"><label for="company">Company</label><input type="text" id="company" autocomplete="organization" placeholder="Acme Corp"></div>
                     </div>
                     <div class="form-group">
-                        <label>Service interest <span class="required">*</span></label>
-                        <select id="service"><option value="" disabled selected>Select a service...</option><option>AI Strategy & Roadmap</option><option>AI Advisory & Consulting</option><option>Custom AI Solutions</option><option>AI Training & Workshops</option><option>Machine Learning</option><option>Natural Language Processing</option><option>Process Automation</option><option>Not sure yet</option></select>
+                        <label for="service">Service interest <span class="required">*</span></label>
+                        <select id="service" required><option value="" disabled selected>Select a service...</option><option>AI Strategy & Roadmap</option><option>AI Advisory & Consulting</option><option>Custom AI Solutions</option><option>AI Training & Workshops</option><option>Machine Learning</option><option>Natural Language Processing</option><option>Process Automation</option><option>Not sure yet</option></select>
                     </div>
                     <hr class="divider">
                     <div class="form-title">Pick a date & time</div>
-                    <div class="form-group"><label>Preferred date <span class="required">*</span></label><input type="date" id="date" min=""></div>
+                    <div class="form-group"><label for="date">Preferred date <span class="required">*</span></label><input type="date" id="date" required min=""></div>
                     <div class="form-group">
-                        <label>Available time slots (PT)</label>
-                        <div class="slots-grid">
-                            <div class="slot" onclick="selectSlot(this)">9:00 AM</div>
-                            <div class="slot" onclick="selectSlot(this)">9:30 AM</div>
-                            <div class="slot" onclick="selectSlot(this)">10:00 AM</div>
-                            <div class="slot" onclick="selectSlot(this)">10:30 AM</div>
-                            <div class="slot" onclick="selectSlot(this)">11:00 AM</div>
-                            <div class="slot unavailable">11:30 AM</div>
-                            <div class="slot unavailable">1:00 PM</div>
-                            <div class="slot" onclick="selectSlot(this)">1:30 PM</div>
-                            <div class="slot" onclick="selectSlot(this)">2:00 PM</div>
-                            <div class="slot" onclick="selectSlot(this)">2:30 PM</div>
-                            <div class="slot" onclick="selectSlot(this)">3:00 PM</div>
-                            <div class="slot" onclick="selectSlot(this)">4:00 PM</div>
-                        </div>
+                        <label id="slotsLabel">Open times (Pacific)</label>
+                        <div id="slots" role="group" aria-labelledby="slotsLabel"></div>
                     </div>
                     <hr class="divider">
-                    <div class="form-group"><label>Tell us about your business & goals</label><textarea id="message" placeholder="What does your business do? What challenges are you facing? What would a win look like for you?"></textarea></div>
-                    <button class="btn-submit" onclick="window.location.href='https://cal.com/first-priority-rhvod8/15min'">Request Consultation →</button>
-                </div>
+                    <div class="form-group"><label for="message">Tell us about your business & goals</label><textarea id="message" placeholder="What does your business do? What challenges are you facing? What would a win look like for you?"></textarea></div>
+                    <p class="booking-status" id="bookingStatus" role="status" aria-live="polite"></p>
+                    <button class="btn-submit" id="bookBtn" type="submit">Book My Call →</button>
+                </form>
                 <div class="success-screen" id="successView">
                     <div class="success-icon">✓</div>
                     <div class="success-title">You're booked in.</div>
                     <p class="success-detail" id="successDetail"></p>
                     <br>
-                    <p class="success-detail">We'll send a confirmation to your email shortly.<br>If you need to reach us in the meantime:<br><br><strong style="color:var(--text)">fprioai@gmail.com</strong><br><strong style="color:var(--text)">+1-831-661-9911</strong></p>
+                    <p class="success-detail">A confirmation with your video call link is on its way to <strong id="successEmail" style="color:var(--text)"></strong>.<br>If you need to reach us in the meantime:<br><br><strong style="color:var(--text)">fprioai@gmail.com</strong><br><strong style="color:var(--text)">+1-831-661-9911</strong></p>
                 </div>
             </div>
         </div>
     </main>
-    <script>
-        const dateInput = document.getElementById('date');
-        dateInput.min = new Date().toISOString().split('T')[0];
-        dateInput.value = dateInput.min;
-        let selectedSlot = null;
-        function selectSlot(el) {
-            document.querySelectorAll('.slot.selected').forEach(s => s.classList.remove('selected'));
-            el.classList.add('selected');
-            selectedSlot = el.textContent.trim();
-        }
-        function submitForm() {
-            const firstName = document.getElementById('firstName').value.trim();
-            const lastName = document.getElementById('lastName').value.trim();
-            const email = document.getElementById('email').value.trim();
-            const service = document.getElementById('service').value;
-            const date = document.getElementById('date').value;
-            if (!firstName || !lastName || !email || !service || !date) { alert('Please fill in all required fields.'); return; }
-            if (!email.includes('@')) { alert('Please enter a valid email address.'); return; }
-            const dateFormatted = new Date(date + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
-            const timeStr = selectedSlot ? ' at ' + selectedSlot + ' PT' : '';
-            document.getElementById('successDetail').textContent = firstName + ', your consultation request for ' + dateFormatted + timeStr + ' has been received. We\'ll confirm within 1 business day.';
-            document.getElementById('formView').style.display = 'none';
-            document.getElementById('successView').style.display = 'block';
-        }
-    </script>
+    <script src="booking.js?v=20261223a" defer></script>
 <script>
 /* ===== Pixel field background ===== */
 (function(){
