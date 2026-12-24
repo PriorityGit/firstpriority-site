@@ -142,4 +142,4 @@ header :is(nav a,.status-badge,.btn-primary,.back-link),.mobile-menu :is(a,butto
 @media(max-width:767px){header .header-container{min-height:34px}}
 /* black outline on every gold button, the hero buttons and the small section labels */
 :is(.btn-primary,.btn-submit,.hero .btn-secondary){-webkit-text-stroke:3px #000;paint-order:stroke fill}
-.section-label{color:#e3c88f;-webkit-text-stroke:3px #000;paint-order:stroke fill}
+.section-label{-webkit-text-stroke:3px rgba(0,0,0,.35);paint-order:stroke fill}
