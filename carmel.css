@@ -93,7 +93,7 @@ main .gradient-text{background:none;-webkit-text-fill-color:currentColor;color:v
 footer a[href*="linkedin"]{color:#d2d5dd!important;border-color:#5a6684!important;border-radius:999px!important;margin-top:1rem;font-size:.95rem!important;text-transform:none!important;letter-spacing:.01em!important}footer a[href*="linkedin"]:hover{color:var(--gold2)!important;border-color:var(--gold2)!important}
 @media(max-width:767px){section.hero{padding:6.2rem 1rem 3.5rem!important}.sarah-strip{border-radius:22px}.sarah-strip .pulse{display:none}}
 .btn-secondary{text-decoration:none}
-.card>.card-photo[style*="card-custom"],.card>.card-photo[style*="nlp-chat"],.card>.card-photo.card-photo-bright{opacity:.05!important}
+.card>.card-photo[style*="card-nlp"]{opacity:.24}.card:hover>.card-photo[style*="card-nlp"]{opacity:.32}
 /* black line with a slow gold shine where the two photos meet */
 .shine-line{position:relative;z-index:11;height:8px;background:#000;overflow:hidden}
 .shine-line::after{content:"";position:absolute;inset:0 auto 0 0;width:40%;background:linear-gradient(90deg,transparent,#a8864a 30%,#f8e7bd 50%,#a8864a 70%,transparent);transform:translateX(-100%);animation:line-shine 8s linear infinite}
