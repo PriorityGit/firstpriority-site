@@ -18,7 +18,7 @@ header{background:var(--navy)!important;backdrop-filter:none;padding-top:1rem;pa
 .mobile-menu a{color:var(--muted)!important;border-color:var(--border)!important}
 .fp-brand{display:flex;align-items:center;text-decoration:none;flex:none}.fp-brand img{height:42px;width:auto;display:block}
 .fp-brand span{margin-left:-14px;color:#d3b577;font:400 34px/42px 'Palatino Linotype','Book Antiqua',Palatino,Georgia,serif;letter-spacing:-.06em}
-nav{gap:1.6rem}nav a{animation:none!important;text-transform:none;font-size:1rem;font-weight:600;letter-spacing:.01em;white-space:nowrap}
+nav{gap:1.6rem}nav a{text-transform:none;font-size:1rem;font-weight:600;letter-spacing:.01em;white-space:nowrap}
 @media(max-width:1180px){header .status-badge{display:none}nav{gap:1.1rem}}
 @media(max-width:940px){nav{gap:.9rem}nav a{font-size:.9rem}.fp-brand img{height:34px}.fp-brand span{font-size:27px;line-height:34px;margin-left:-12px}header .btn-primary{padding:.6rem .9rem}}
 header .status-badge{text-transform:none;letter-spacing:.01em;font-size:.88rem;background:transparent;border-color:var(--border);color:var(--muted);white-space:nowrap}
@@ -143,3 +143,12 @@ header :is(nav a,.status-badge,.btn-primary,.back-link),.mobile-menu :is(a,butto
 /* black outline on every gold button, the hero buttons and the small section labels */
 :is(.btn-primary,.btn-submit,.hero .btn-secondary){-webkit-text-stroke:3px #000;paint-order:stroke fill}
 .section-label{font-size:1.144rem;-webkit-text-stroke:3px rgba(0,0,0,.35);paint-order:stroke fill}
+/* top menu: each link glows for 1.5s, fades over .5s, then the next one, left to right (5 links x 2s) */
+header nav a{animation:nav-glow 10s linear infinite}
+header nav a:nth-child(2){animation-delay:2s}header nav a:nth-child(3){animation-delay:4s}header nav a:nth-child(4){animation-delay:6s}header nav a:nth-child(5){animation-delay:8s}
+@keyframes nav-glow{0%,20%,100%{color:var(--muted);text-shadow:none}2.5%,15%{color:#fff3d0;text-shadow:0 0 6px #ffe296,0 0 14px rgba(255,214,130,.95),0 0 28px rgba(255,205,110,.8)}}
+/* Home is hidden at this width, so four links share the cycle */
+@media(min-width:768px) and (max-width:940px){header nav a{animation-name:nav-glow-4;animation-duration:8s}
+header nav a:nth-child(2){animation-delay:0s}header nav a:nth-child(3){animation-delay:2s}header nav a:nth-child(4){animation-delay:4s}header nav a:nth-child(5){animation-delay:6s}}
+@keyframes nav-glow-4{0%,25%,100%{color:var(--muted);text-shadow:none}3.1%,18.75%{color:#fff3d0;text-shadow:0 0 6px #ffe296,0 0 14px rgba(255,214,130,.95),0 0 28px rgba(255,205,110,.8)}}
+@media(prefers-reduced-motion:reduce){header nav a{animation:none}}
