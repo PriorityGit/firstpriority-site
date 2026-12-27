@@ -41,7 +41,7 @@ footer a{color:var(--muted)}.footer-links{display:flex;flex-wrap:wrap;justify-co
 .get li{position:relative;padding:.2rem 0 .2rem 1.4rem}
 .get li::before{content:"";position:absolute;left:0;top:.85rem;width:.5rem;height:.5rem;border-radius:50%;background:var(--gold)}
 .get-label{font-weight:700;color:var(--accent)}
-.signs{list-style:none}.signs li{padding:1rem 0;border-bottom:1px solid var(--border);font:600 1.3rem/1.4 var(--serif)}
+.signs{list-style:none;text-align:center;text-wrap:balance}.signs li{padding:1rem 0;border-bottom:1px solid var(--border);font:600 1.3rem/1.4 var(--serif)}
 .more{text-align:center;margin-top:2rem;color:var(--muted)}.more a{color:#7a5c22;font-weight:700}
 #book{text-align:center}#book .cta-card{max-width:46rem;margin:0 auto;padding:3rem 1.5rem}
 .footer-links a{display:inline-flex;align-items:center;gap:.45rem;text-decoration:none}.footer-links a:hover{color:var(--gold2)}
