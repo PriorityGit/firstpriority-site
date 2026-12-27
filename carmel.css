@@ -162,3 +162,7 @@ header nav a:nth-child(2){animation-delay:0s}header nav a:nth-child(3){animation
 /* core service cards: gold "More about" button, lined up along the bottom of the cards */
 .card:has(>.card-more){display:flex;flex-direction:column}.card-more{margin-top:auto;padding-top:1.3rem;text-align:center}
 .card-more .btn-primary{display:inline-block;padding:.7rem 1.2rem;line-height:1.35;font-size:.95rem;text-wrap:balance}
+/* moving photos (live-photos.js): sits over the still photo and drifts with it */
+.live-photo{position:absolute;inset:0;z-index:-1;pointer-events:none;transform:scale(1.02);animation:photo-drift 26s ease-in-out infinite alternate}
+#try-sarah .live-photo{animation-direction:alternate-reverse}
+.live-photo canvas{display:block;width:100%;height:100%}

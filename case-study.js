@@ -1,22 +1,23 @@
 // Client-results chart: Google Business Profile stats for a local towing company
-// (name withheld), Jun–Oct 2026. Values read from the profile's monthly charts; they
-// sum to the profile totals (408 interactions, 207 direction requests).
-// November is omitted because the month is still in progress.
+// (name withheld), Jun–Dec 2026. Jul–Dec values read from the profile's monthly charts on
+// Dec 26, 2026; they sum to the profile totals (565 interactions, 319 direction requests).
+// December is a partial month (to Dec 26), so its segment is drawn dashed.
 (function () {
   var root = document.getElementById('results');
   if (!root) return;
 
-  var MONTHS = ['Jun', 'Jul', 'Aug', 'Sep', 'Oct'];
+  var MONTHS = ['Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec*'];
   var SERIES = [
-    { label: 'Profile interactions', color: '#a8864a', vals: [24, 21, 98, 129, 136], area: true, delay: 0 },
-    { label: 'Direction requests',   color: '#2e6b4f', vals: [0, 0, 73, 61, 73],     delay: 350 }
+    { label: 'Profile interactions', color: '#a8864a', vals: [24, 21, 98, 129, 139, 72, 106], area: true, delay: 0 },
+    { label: 'Direction requests',   color: '#2e6b4f', vals: [0, 0, 73, 61, 75, 37, 73], delay: 350 }
   ];
-  var MAX = 160, TICKS = [40, 80, 120, 160], START = 1; // index into MONTHS
+  var MAX = 160, TICKS = [40, 80, 120, 160], START = 1, DIP = 5; // indexes into MONTHS
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var NS = 'http://www.w3.org/2000/svg';
   var svg = root.querySelector('.cs-chart svg');
   var W, H, L = 34, R = 14, T = 30, B = 28;
-  var shown = SERIES.map(function () { return [0, 0, 0, 0, 0]; });
+  function zeros() { return SERIES.map(function () { return MONTHS.map(function () { return 0; }); }); }
+  var shown = zeros();
 
   function el(name, attrs, parent) {
     var e = document.createElementNS(NS, name);
@@ -78,6 +79,7 @@
       var p = {};
       if (s.area) p.area = el('path', { class: 'cs-area', fill: 'url(#csArea)' });
       p.line = el('path', { class: 'cs-line' }); p.line.style.stroke = s.color;
+      p.partial = el('path', { class: 'cs-line cs-partial' }); p.partial.style.stroke = s.color;
       // a glowing pulse that keeps traveling along the line, left to right
       p.comet = el('path', { class: 'cs-comet', pathLength: 100 });
       p.comet.style.stroke = p.comet.style.color = s.color; p.comet.style.animationDelay = (s.delay / 1000) + 's';
@@ -90,7 +92,7 @@
         }
         var d = el('circle', { r: 4.5, class: 'cs-dot' }); d.style.stroke = s.color;
         var hit = el('circle', { r: 14, class: 'cs-hit', tabindex: 0 });
-        var html = '<b>' + MONTHS[i] + ' 2026</b>' + s.label + ': ' + v;
+        var html = '<b>' + (i === MONTHS.length - 1 ? 'Dec 1–26, 2026' : MONTHS[i] + ' 2026') + '</b>' + s.label + ': ' + v;
         hit.addEventListener('mousemove', function (e) { showTip(e, html); });
         hit.addEventListener('focus', function (e) { showTip(e, html); });
         hit.addEventListener('mouseleave', hideTip);
@@ -99,6 +101,13 @@
       });
       return p;
     });
+    // Notes on the November dip and the December rebound.
+    function note(i, py, anchor, cls, lines) {
+      var t = el('text', { x: x(i), y: py, class: 'cs-note ' + cls, 'text-anchor': anchor });
+      lines.forEach(function (l, n) { el('tspan', { x: x(i), dy: n ? 14 : 0 }, t).textContent = l; });
+    }
+    note(DIP, y(37) + 22, 'middle', '', ['Many changes', 'in Nov']);
+    note(DIP + 1, y(106) - 28, 'end', 'up', ['▲ Back up', '47%']);
     render();
   }
 
@@ -106,7 +115,8 @@
     SERIES.forEach(function (s, si) {
       var v = shown[si], p = parts[si];
       var pts = v.map(function (val, i) { return x(i).toFixed(1) + ',' + y(val).toFixed(1); });
-      p.line.setAttribute('d', 'M' + pts.join(' L'));
+      p.line.setAttribute('d', 'M' + pts.slice(0, -1).join(' L'));
+      p.partial.setAttribute('d', 'M' + pts.slice(-2).join(' L'));
       p.comet.setAttribute('d', 'M' + pts.join(' L'));
       if (p.area) p.area.setAttribute('d', 'M' + x(0) + ',' + y(0) + ' L' + pts.join(' L') + ' L' + x(v.length - 1) + ',' + y(0) + ' Z');
       p.dots.forEach(function (d, i) {
@@ -174,7 +184,7 @@
       if (vis && away && !(reduce && started)) start();
       if (!vis && started && !reduce) {  // reset off-screen so the replay starts from the baseline
         climbTok++; root.classList.remove('cs-live');
-        shown = SERIES.map(function () { return [0, 0, 0, 0, 0]; }); render();
+        shown = zeros(); render();
       }
       away = !vis;
     }, { threshold: 0.3 });
