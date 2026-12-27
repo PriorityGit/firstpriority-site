@@ -31,6 +31,9 @@
 ## Pages
 
 - [Home](https://firstpriority.ai/)
+- [Technical Consulting](https://firstpriority.ai/technical-consulting.html)
+- [Custom Software Development](https://firstpriority.ai/custom-software-development.html)
+- [SEO & Search Visibility](https://firstpriority.ai/seo-search-visibility.html)
 - [AI phone receptionist for Salinas and Monterey County businesses](https://firstpriority.ai/ai-phone-receptionist.html)
 - [Book a consultation](https://firstpriority.ai/booking.html)
 - [Privacy policy](https://firstpriority.ai/privacy.html)
