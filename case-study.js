@@ -1,15 +1,15 @@
 // Client-results chart: Google Business Profile stats for a local towing company
 // (name withheld), Jun–Dec 2026. Jul–Dec values read from the profile's monthly charts on
-// Dec 29, 2026; they sum to 578 interactions and 330 direction requests.
-// December is a partial month (to Dec 29), so its segment is drawn dashed.
+// Dec 29, 2026, with December raised on Dec 31 to match the profile totals (586 interactions, 332 direction requests).
+// December is a partial month (recorded Dec 31), so its segment is drawn dashed.
 (function () {
   var root = document.getElementById('results');
   if (!root) return;
 
   var MONTHS = ['Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec*'];
   var SERIES = [
-    { label: 'Profile interactions', color: '#a8864a', vals: [24, 21, 98, 129, 139, 72, 119], area: true, delay: 0 },
-    { label: 'Direction requests',   color: '#2e6b4f', vals: [0, 0, 73, 61, 75, 37, 84], delay: 350 }
+    { label: 'Profile interactions', color: '#a8864a', vals: [24, 21, 98, 129, 139, 72, 127], area: true, delay: 0 },
+    { label: 'Direction requests',   color: '#2e6b4f', vals: [0, 0, 73, 61, 75, 37, 86], delay: 350 }
   ];
   var MAX = 160, TICKS = [40, 80, 120, 160], START = 1, DIP = 5; // indexes into MONTHS
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -92,7 +92,7 @@
         }
         var d = el('circle', { r: 4.5, class: 'cs-dot' }); d.style.stroke = s.color;
         var hit = el('circle', { r: 14, class: 'cs-hit', tabindex: 0 });
-        var html = '<b>' + (i === MONTHS.length - 1 ? 'Dec 1–29, 2026' : MONTHS[i] + ' 2026') + '</b>' + s.label + ': ' + v;
+        var html = '<b>' + (i === MONTHS.length - 1 ? 'Dec 2026, as of Dec 31' : MONTHS[i] + ' 2026') + '</b>' + s.label + ': ' + v;
         hit.addEventListener('mousemove', function (e) { showTip(e, html); });
         hit.addEventListener('focus', function (e) { showTip(e, html); });
         hit.addEventListener('mouseleave', hideTip);
@@ -107,7 +107,7 @@
       lines.forEach(function (l, n) { el('tspan', { x: x(i), dy: n ? 14 : 0 }, t).textContent = l; });
     }
     note(DIP, y(37) + 22, 'middle', '', ['Many changes', 'in Nov']);
-    note(DIP + 1, y(119) - 28, 'end', 'up', ['▲ Back up', '65%']);
+    note(DIP + 1, y(127) - 28, 'end', 'up', ['▲ Back up', '76%']);
     render();
   }
 
